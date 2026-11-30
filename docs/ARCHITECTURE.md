@@ -1,40 +1,10 @@
 # Arquitectura
 
-> El agente lo lee antes de implementar. Mantén aquí el contexto que no cabe en una feature concreta.
+El proyecto prototipa el enrutamiento de correos a bandejas configurables. El equipo usa una taxonomía de ejemplo para desarrollar el clasificador y prepara corpus públicos para evaluar su comportamiento de forma reproducible.
 
-## Visión general
-
-Producto/proyecto:
-
-Usuarios principales:
-
-Objetivo no negociable:
-
-## Componentes
-
-- (rellenar) Componente:
-  - Responsabilidad:
-  - Entradas/salidas:
-  - Dueño/riesgo:
-
-## Flujo de datos
-
-1. (rellenar)
-
-## Integraciones externas
-
-- (rellenar) Servicio/API:
-  - Contrato:
-  - Credenciales/config:
-  - Entorno local/CI:
-
-## Restricciones conocidas
-
-- (rellenar) Rendimiento, seguridad, compatibilidad, despliegue, coste, etc.
-
-## Decisiones abiertas
-
-- (rellenar) Preguntas que bloquean diseño futuro.
+- `src/domain.ts` define los contratos de correo, taxonomía y decisión. Los adjuntos pueden incluir nombre y tipo MIME. Una abstención tiene destino nulo y la confianza debe ser finita y estar entre 0 y 1.
+- `src/taxonomy.ts` carga un fichero JSON local y valida destinos con identificadores únicos. `config/taxonomy.example.json` muestra el formato.
+- S2 usará estos contratos para normalizar correos etiquetados y reservar lotes de evaluación. S3 validará las decisiones en ejecución.
 
 <!-- Los specs aprobados se anexan debajo con marcadores harness:<id>. -->
 

@@ -1,0 +1,6 @@
+{
+  "destinations": [
+    { "id": "billing", "label": "Facturación" },
+    { "id": "technical-support", "label": "Soporte técnico" }
+  ]
+}

@@ -1,37 +1,14 @@
 # Convenciones
 
-- Metodología: SDD (una feature a la vez, spec aprobado antes de implementar).
-- Sin ramas por feature: el harness trabaja en la rama actual y commitea cada feature ahí (`feat(<name>): <título>`). Para aislar una corrida entera, usa un `git worktree`.
-- Una feature `sdd:true` queda en `review_pending` tras implementar; revisas el diff y la cierras con `spec.mjs done` (o `git revert` para descartarla).
-- Tests obligatorios para cerrar una feature.
+- Trabajar en `main`, una feature cada vez y con el spec aprobado.
+- Implementar en TypeScript sobre Node.js 22.18 o posterior. Usar pnpm mediante Corepack y versionar el lockfile.
+- Mantener los contratos y la carga de configuración en `src/`, los ejemplos de configuración en `config/` y las pruebas en `tests/`.
+- Mantener los identificadores de destino en el fichero de taxonomía. Se comparan literalmente y distinguen mayúsculas de minúsculas.
+- El harness deja las features verificadas en `review_pending`. Tras el smoke test humano, se cierran con `node .harness/spec.mjs done <id>`.
 
-## Estilo de código
+## Comandos locales
 
-Lenguaje/framework principal:
-
-Gestor de paquetes:
-
-Comandos locales:
-
-- Instalar:
-- Lint:
-- Typecheck/build:
-- Test:
-- Dev server:
-
-Estructura relevante:
-
-- (rellenar) Carpeta:
-  - Propósito:
-
-Reglas de diseño/API:
-
-- (rellenar)
-
-Reglas de tests:
-
-- (rellenar)
-
-Reglas de despliegue:
-
-- (rellenar)
+- Instalar con `corepack pnpm install --frozen-lockfile`.
+- Comprobar tipos con `corepack pnpm typecheck`.
+- Ejecutar ESLint con `corepack pnpm lint`.
+- Ejecutar las pruebas con `corepack pnpm test`.
