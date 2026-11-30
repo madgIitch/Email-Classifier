@@ -54,7 +54,7 @@
       "description": "Explorar y elegir datasets públicos con texto y, si existen, imágenes válidas (registrar licencia, tamaño y razones en docs/DECISIONS.md). Definir un formato normalizado de ejemplo etiquetado, un loader/script de descarga reproducible y un mapeo etiqueta→taxonomía. Fallback: generador de correos sintéticos etiquetados si ningún dataset encaja. Reservar un split de evaluación fijo.",
       "priority": 1,
       "sdd": true,
-      "status": "spec_ready",
+      "status": "review_pending",
       "spec_approved": true,
       "dependencies": [
         "S1"

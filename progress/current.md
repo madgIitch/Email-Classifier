@@ -1,6 +1,6 @@
 # Sesión actual
 
-Feature: **S1 · scaffold-domain** — estado: `review_pending`.
+Feature: **S2 · dataset** — estado: `review_pending`.
 
 - agente: sesión
 - rama: `main`
@@ -8,10 +8,10 @@ Feature: **S1 · scaffold-domain** — estado: `review_pending`.
 
 ## Siguiente acción
 
-- Revisar el diff del commit `feat(scaffold-domain)` y cerrar con `node .harness/spec.mjs done S1` (o `git revert` para descartarlo).
+- Revisar el diff del commit `feat(dataset)` y cerrar con `node .harness/spec.mjs done S2` (o `git revert` para descartarlo).
 
 ## Último resultado
 
 | intento | resultado | gate fallido | tts(s) | coste |
 |--:|--|--|--:|--:|
-| 1 | OK | — | 4.1 | — |
+| 1 | OK | — | 3.7 | — |
