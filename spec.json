@@ -54,11 +54,29 @@
       "description": "Explorar y elegir datasets públicos con texto y, si existen, imágenes válidas (registrar licencia, tamaño y razones en docs/DECISIONS.md). Definir un formato normalizado de ejemplo etiquetado, un loader/script de descarga reproducible y un mapeo etiqueta→taxonomía. Fallback: generador de correos sintéticos etiquetados si ningún dataset encaja. Reservar un split de evaluación fijo.",
       "priority": 1,
       "sdd": true,
-      "status": "pending",
-      "spec_approved": false,
+      "status": "spec_ready",
+      "spec_approved": true,
       "dependencies": [
         "S1"
-      ]
+      ],
+      "acceptance": [
+        "Descargar o verificar ambos corpus contra revisión y SHA-256 documentados. Registrar licencia, tamaño y limitaciones. Mantener los originales y los datos derivados en data/, excluidos de Git.",
+        "El CSV multilingüe normaliza a ejemplos Email y genera una taxonomía que el cargador de S1 acepta. Solo asunto y cuerpo forman la entrada del clasificador. Enron se conserva para inspección local, con etiquetas temáticas. La primera evaluación es de texto.",
+        "Guardar un manifiesto reproducible con 5 lotes de ajuste del 2 %, 5 de validación del 2 %, 1 final del 20 % y 6 de reserva del 10 %. Los porcentajes son objetivos tras deduplicación. Cada grupo aparece en un solo lote y se publican recuentos reales por bandeja e idioma.",
+        "La preparación inicial exporta solo el primer lote de ajuste. Cada apertura posterior se registra con lote, fecha y propósito. Si un lote de validación o final se usa para ajustes, queda marcado como retirado de esa función sin reescribir el manifiesto.",
+        "Pasan los gates del harness y una preparación local completa dos veces genera el mismo manifiesto."
+      ],
+      "scope": [
+        ".gitignore",
+        "package.json",
+        "pnpm-lock.yaml",
+        "src/dataset/**",
+        "config/**",
+        "tests/**"
+      ],
+      "answers_hash": "sha256:39711059585cd0023baf925ec2c491d9795edb9feb96e980173d414c9cf31fc6",
+      "approved_by": "pepe",
+      "approved_at": "2026-11-30T23:29:38.204Z"
     },
     {
       "id": "S3",

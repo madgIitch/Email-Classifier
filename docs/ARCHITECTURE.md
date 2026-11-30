@@ -30,3 +30,24 @@ Proyecto TypeScript con pnpm y gates reales (typecheck, lint, test) en .harness/
 - **edge_cases:** cubierta
 - **ui_states:** cubierta
 
+<!-- harness:S2 -->
+## S2 · Sprint 2 · Dataset de correos (texto + imágenes)
+
+Explorar y elegir datasets públicos con texto y, si existen, imágenes válidas (registrar licencia, tamaño y razones en docs/DECISIONS.md). Definir un formato normalizado de ejemplo etiquetado, un loader/script de descarga reproducible y un mapeo etiqueta→taxonomía. Fallback: generador de correos sintéticos etiquetados si ningún dataset encaja. Reservar un split de evaluación fijo.
+
+### Scope aprobado
+
+  - `.gitignore`
+  - `package.json`
+  - `pnpm-lock.yaml`
+  - `src/dataset/**`
+  - `config/**`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** cubierta
+- **external_contracts:** cubierta
+- **edge_cases:** cubierta
+- **ui_states:** cubierta
+

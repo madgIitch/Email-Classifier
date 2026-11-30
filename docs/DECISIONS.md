@@ -40,3 +40,16 @@ Decisiones registradas:
 - **tests:** cubierta
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+<!-- harness:S2 -->
+## 2026-11-30 · S2 aprobado
+
+Contexto: se aprobó el spec `S2` (Sprint 2 · Dataset de correos (texto + imágenes)).
+
+Decisiones registradas:
+
+- **auth_secrets:** cubierta
+- **rollback_compat:** cubierta
+- **tests:** cubierta
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
