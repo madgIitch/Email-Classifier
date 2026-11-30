@@ -85,7 +85,7 @@
       "description": "Interfaz Classifier independiente del proveedor: recibe Email + Taxonomy y devuelve Decision con salida estructurada validada por esquema. Construcción del prompt a partir de la taxonomía, umbral de confianza con abstención/bandeja de revisión manual, reintentos ante salida inválida. Probado con un proveedor falso (mock) determinista.",
       "priority": 1,
       "sdd": true,
-      "status": "spec_ready",
+      "status": "review_pending",
       "spec_approved": true,
       "dependencies": [
         "S1"
