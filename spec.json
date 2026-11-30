@@ -1,13 +1,128 @@
 {
-  "project": "REPLACE_ME",
-  "description": "",
+  "project": "email-classifier",
+  "description": "Prototipo de clasificador de emails: a partir de asunto, cuerpo e imágenes adjuntas decide a qué bandeja/departamento derivar el correo mediante un agente de decisión. Se compara un modelo alojado (el de referencia) frente a un modelo de pesos abiertos en local. Taxonomía de destinos configurable, porque aún no hay correos reales.",
   "rules": {
     "one_feature_at_a_time": true,
     "require_tests_to_close": true,
     "require_approved_spec_to_implement": true,
-    "valid_status": ["pending", "spec_ready", "in_progress", "review_pending", "done", "blocked"],
+    "valid_status": [
+      "pending",
+      "spec_ready",
+      "in_progress",
+      "review_pending",
+      "done",
+      "blocked"
+    ],
     "sdd_required_when": "feature tiene \"sdd\": true",
     "max_attempts": 3
   },
-  "features": []
+  "features": [
+    {
+      "id": "S1",
+      "name": "scaffold-domain",
+      "title": "Sprint 1 · Scaffold y modelo de dominio",
+      "description": "Proyecto TypeScript con pnpm y gates reales (typecheck, lint, test) en .harness/gates.config.json. Tipos de dominio: Email (asunto, cuerpo, adjuntos/imágenes), Taxonomy (bandejas/departamentos cargados desde un fichero de configuración, no hardcodeados) y Decision (destino, confianza, justificación, abstención). Rellenar docs/ARCHITECTURE.md y docs/CONVENTIONS.md.",
+      "priority": 1,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": []
+    },
+    {
+      "id": "S2",
+      "name": "dataset",
+      "title": "Sprint 2 · Dataset de correos (texto + imágenes)",
+      "description": "Explorar y elegir datasets públicos con texto y, si existen, imágenes válidas (registrar licencia, tamaño y razones en docs/DECISIONS.md). Definir un formato normalizado de ejemplo etiquetado, un loader/script de descarga reproducible y un mapeo etiqueta→taxonomía. Fallback: generador de correos sintéticos etiquetados si ningún dataset encaja. Reservar un split de evaluación fijo.",
+      "priority": 1,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S1"
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "classifier-core",
+      "title": "Sprint 3 · Núcleo del agente de decisión",
+      "description": "Interfaz Classifier independiente del proveedor: recibe Email + Taxonomy y devuelve Decision con salida estructurada validada por esquema. Construcción del prompt a partir de la taxonomía, umbral de confianza con abstención/bandeja de revisión manual, reintentos ante salida inválida. Probado con un proveedor falso (mock) determinista.",
+      "priority": 1,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S1"
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "hosted-provider",
+      "title": "Sprint 4 · Adaptador de Jev (TypeSafe AI, modelo alojado)",
+      "description": "Adaptador de Jev (modelo `typesafe-ai/jev`, no-LLM 'System One': recibe estado + pregunta Choice con las bandejas como opciones y devuelve probabilidades en una pasada). Vías de acceso a evaluar: AI SDK/AI Gateway (`experimental_evaluate`) o API directa de TypeSafe. Credenciales por variable de entorno, timeouts, errores y rate limits, registro de latencia y coste por correo. Jev es solo texto: las imágenes no entran aquí (ver S7). Está en early access: verificar acceso y docs en typesafe.ai antes de aprobar el spec.",
+      "priority": 4,
+      "sdd": true,
+      "status": "postponed",
+      "spec_approved": false,
+      "dependencies": [
+        "S3",
+        "S6"
+      ],
+      "postponed_from": "pending",
+      "postponed_at": "2026-11-30",
+      "postponed_trigger": "Se obtiene acceso/API key de TypeSafe para Jev (typesafe-ai/jev)"
+    },
+    {
+      "id": "S5",
+      "name": "local-open-weights",
+      "title": "Sprint 5 · Adaptador de pesos abiertos en local",
+      "description": "Adaptador para un modelo de pesos abiertos servido en local (runtime tipo Ollama/llama.cpp/vLLM con API compatible, a decidir). Mismo contrato que el Sprint 4; documentar requisitos de hardware, cuantización elegida, y cómo se fuerza la salida estructurada. Registrar latencia y recursos. Al ser un LLM generativo (a diferencia de Jev), documentar cómo se mapea su salida a probabilidades por bandeja (p. ej. logprobs o salida estructurada) para que sea comparable con Jev.",
+      "priority": 2,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S3"
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "eval-harness",
+      "title": "Sprint 6 · Evaluación y comparación",
+      "description": "Runner de evaluación sobre el split fijo del Sprint 2: accuracy, macro-F1, matriz de confusión, tasa de abstención, latencia p50/p95 y coste por correo. Informe reproducible comparando modelos locales de pesos abiertos (p. ej. distintos tamaños/cuantizaciones) y registro de proveedores extensible, de modo que Jev (S4) se añada después sin cambiar el runner. Conclusiones en docs/DECISIONS.md.",
+      "priority": 2,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S2",
+        "S5"
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "multimodal-images",
+      "title": "Sprint 7 · Imágenes en la decisión",
+      "description": "Incorporar imágenes adjuntas a la clasificación. Jev solo acepta texto, así que para Jev las imágenes pasan por un paso previo (OCR/captioning con un modelo de visión local o alojado) que añade texto al estado; el modelo local con visión puede recibirlas directamente. Medir con el eval del Sprint 6 el delta frente a solo texto y documentar casos donde la imagen cambia la decisión.",
+      "priority": 3,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S6"
+      ]
+    },
+    {
+      "id": "S8",
+      "name": "tuning-handoff",
+      "title": "Sprint 8 · Ajuste a correos reales y entrega",
+      "description": "Con la taxonomía y correos reales del target: sustituir taxonomía, re-evaluar, ajustar prompts/umbrales, y decidir proveedor recomendado. CLI/endpoint mínimo para clasificar un .eml y documentación de uso. Depende de recibir datos reales.",
+      "priority": 3,
+      "sdd": true,
+      "status": "pending",
+      "spec_approved": false,
+      "dependencies": [
+        "S7"
+      ]
+    }
+  ]
 }
