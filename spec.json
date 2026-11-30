@@ -24,7 +24,7 @@
       "description": "Proyecto TypeScript con pnpm y gates reales (typecheck, lint, test) en .harness/gates.config.json. Tipos de dominio: Email (asunto, cuerpo, adjuntos/imágenes), Taxonomy (bandejas/departamentos cargados desde un fichero de configuración, no hardcodeados) y Decision (destino, confianza, justificación, abstención). Rellenar docs/ARCHITECTURE.md y docs/CONVENTIONS.md.",
       "priority": 1,
       "sdd": true,
-      "status": "review_pending",
+      "status": "done",
       "spec_approved": true,
       "dependencies": [],
       "acceptance": [
