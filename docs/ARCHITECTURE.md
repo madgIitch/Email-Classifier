@@ -51,3 +51,20 @@ Explorar y elegir datasets públicos con texto y, si existen, imágenes válidas
 - **edge_cases:** cubierta
 - **ui_states:** cubierta
 
+<!-- harness:S3 -->
+## S3 · Sprint 3 · Núcleo del agente de decisión
+
+Interfaz Classifier independiente del proveedor: recibe Email + Taxonomy y devuelve Decision con salida estructurada validada por esquema. Construcción del prompt a partir de la taxonomía, umbral de confianza con abstención/bandeja de revisión manual, reintentos ante salida inválida. Probado con un proveedor falso (mock) determinista.
+
+### Scope aprobado
+
+  - `src/classifier/**`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** cubierta
+- **external_contracts:** cubierta
+- **edge_cases:** cubierta
+- **ui_states:** cubierta
+

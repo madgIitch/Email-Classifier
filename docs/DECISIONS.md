@@ -59,3 +59,16 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 Los scripts fijan la revisión de Tobi Bueck y las huellas SHA-256 de los originales en `src/dataset/sources.ts`. El CSV principal ocupa 25.996.354 bytes y el archivo de Enron ocupa 4.523.350 bytes. Los tickets tienen licencia CC BY-NC 4.0. Enron queda para inspección local de correos reales y anotaciones temáticas. La primera evaluación usa solo texto.
 
 La semilla inicial es `S2-v1`. Se agrupan los mensajes con asunto y cuerpo equivalentes tras normalizar Unicode, espacios y mayúsculas. Se elimina una copia duplicada en el CSV fijado y quedan 28.586 ejemplos. El CSV carece de identificadores de hilo, por lo que las paráfrasis y los mensajes relacionados con texto distinto pueden quedar en lotes diferentes. La asignación estratifica por bandeja e idioma. El lote inicial contiene 572 ejemplos. La apertura de lotes se registra localmente y los originales completos permanecen accesibles en disco.
+
+<!-- harness:S3 -->
+## 2026-11-30 · S3 aprobado
+
+Contexto: se aprobó el spec `S3` (Sprint 3 · Núcleo del agente de decisión).
+
+Decisiones registradas:
+
+- **auth_secrets:** cubierta
+- **rollback_compat:** cubierta
+- **tests:** cubierta
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
