@@ -1,2 +1,5 @@
 .harness/harness-state.json
 .harness/interviews/
+
+/data/
+/node_modules/

@@ -12,3 +12,14 @@
 - Comprobar tipos con `corepack pnpm typecheck`.
 - Ejecutar ESLint con `corepack pnpm lint`.
 - Ejecutar las pruebas con `corepack pnpm test`.
+
+## Preparar el dataset de S2
+
+1. Ejecuta `corepack pnpm dataset:download` para descargar o verificar los originales fijados en `data/raw/`.
+2. Ejecuta `corepack pnpm dataset:prepare`. El comando muestra recuentos y genera `manifest.json`, `taxonomy.json`, `openings.json` y `ajuste-1.jsonl` en `data/prepared/<huella>/`.
+3. Abre otra tanda con `corepack pnpm dataset:open validacion-1 "Evaluar la primera ronda"`.
+4. Si sus casos se usan para ajustar, registra la retirada con `corepack pnpm dataset:open validacion-1 "Revisar errores" --ajuste`. El lote queda retirado de evaluación y su asignación original sigue en el manifiesto.
+
+El JSONL contiene un ejemplo por línea con `id`, `groupId`, `language`, `email` y `expectedDestinationId`. Usa únicamente `email` como entrada del clasificador. Consulta los recuentos por destino e idioma en `manifest.json`. Enron queda disponible en su archivo original para inspección local.
+
+Si una interrupción deja un directorio `.lock` en la salida preparada, comprueba que no se esté ejecutando otro comando de dataset y elimina ese directorio vacío antes de reintentar.
