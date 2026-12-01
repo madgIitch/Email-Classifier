@@ -114,15 +114,15 @@
       "description": "Adaptador de Jev (modelo `typesafe-ai/jev`, no-LLM 'System One': recibe estado + pregunta Choice con las bandejas como opciones y devuelve probabilidades en una pasada). Vías de acceso a evaluar: AI SDK/AI Gateway (`experimental_evaluate`) o API directa de TypeSafe. Credenciales por variable de entorno, timeouts, errores y rate limits, registro de latencia y coste por correo. Jev es solo texto: las imágenes no entran aquí (ver S7). Está en early access: verificar acceso y docs en typesafe.ai antes de aprobar el spec.",
       "priority": 4,
       "sdd": true,
-      "status": "postponed",
+      "status": "shelved",
       "spec_approved": false,
       "dependencies": [
         "S3",
         "S6"
       ],
-      "postponed_from": "pending",
-      "postponed_at": "2026-11-30",
-      "postponed_trigger": "Se obtiene acceso/API key de TypeSafe para Jev (typesafe-ai/jev)"
+      "shelved_from": "pending",
+      "shelved_at": "2026-12-01",
+      "shelved_reason": "Para el prototipo se estima el coste de la API con un cálculo (docs/COSTE-API.md); no se integra"
     },
     {
       "id": "S5",
