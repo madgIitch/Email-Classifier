@@ -35,7 +35,7 @@ Este repo usa un flujo SDD controlado por `.harness/`. Antes de implementar, el 
 
 Cuando el dev decide que un sprint no merece hacerse ahora (poca demanda, riesgo, cambio de rumbo), se aparta en lugar de borrarlo:
 
-- `node .harness/spec.mjs shelve <id> "motivo"` (el motivo es obligatorio, mínimo 10 caracteres). Solo admite features en `pending`, `spec_ready` o `blocked`: una feature ya implementada (`review_pending`) se cierra con `done` o se revierte con `git revert`, no se aparta.
+- `node .harness/spec.mjs shelve <id> "motivo"` (el motivo es obligatorio, mínimo 10 caracteres). Admite features en `pending`, `spec_ready`, `blocked` o `postponed` (una pospuesta que ya no se va a esperar se aparta heredando su estado previo y descartando el disparador); una feature ya implementada (`review_pending`) se cierra con `done` o se revierte con `git revert`, no se aparta.
 - Queda con `status: "shelved"`, `shelved_at`, `shelved_reason` y `shelved_from`. Sale de la cola del orquestador y de los avisos de aprobación, pero conserva su entrevista y su spec. El orquestador en seco (`--dry-run`) las lista aparte.
 - Si otras features vivas dependen de ella, el comando lo avisa para que el dev decida si también se apartan.
 - `node .harness/spec.mjs unshelve <id>` la reactiva en el estado en que estaba (`spec_ready` si estaba `blocked`).

@@ -410,16 +410,19 @@ function done(id) {
 
 // Apartar una feature (decisión del dev): sale de la cola y de los avisos, conserva su spec y se puede reactivar.
 // Solo se aparta lo que aún no se ha implementado: una feature en review_pending/done se cierra o se revierte, no se aparta.
-const SHELVABLE = ["pending", "spec_ready", "blocked"];
+const SHELVABLE = ["pending", "spec_ready", "blocked", "postponed"];
 function shelve(id, reason) {
   const spec = loadSpec();
   const f = feature(spec, id);
   if (f.status === "shelved") throw new Error(`Feature ${id} ya está apartada.`);
   if (!SHELVABLE.includes(f.status)) throw new Error(`Feature ${id} está en ${f.status}: solo se pueden apartar ${SHELVABLE.join(", ")}. Una feature implementada se cierra con done o se revierte con git revert.`);
+  // Una pospuesta que ya no se va a esperar se aparta directamente: hereda su estado previo y se descarta el disparador.
+  const wasPostponed = f.status === "postponed";
   const why = String(reason ?? "").trim();
   if (why.length < 10) throw new Error('Indica el motivo (mínimo 10 caracteres): node .harness/spec.mjs shelve <id> "motivo".');
   const dependents = spec.features.filter((x) => x.status !== "done" && x.status !== "shelved" && (x.dependencies ?? []).includes(f.id));
-  f.shelved_from = f.status;
+  f.shelved_from = wasPostponed ? (f.postponed_from ?? "spec_ready") : f.status;
+  if (wasPostponed) { delete f.postponed_from; delete f.postponed_at; delete f.postponed_trigger; }
   f.status = "shelved";
   f.shelved_at = new Date().toISOString().slice(0, 10);
   f.shelved_reason = why;
@@ -873,7 +876,7 @@ if [ -e spec.json ] && [ "$FORCE" -ne 1 ]; then say "salto spec.json (ya existe)
     "one_feature_at_a_time": true,
     "require_tests_to_close": true,
     "require_approved_spec_to_implement": true,
-    "valid_status": ["pending", "spec_ready", "in_progress", "review_pending", "done", "blocked"],
+    "valid_status": ["pending", "spec_ready", "in_progress", "review_pending", "done", "blocked", "shelved", "postponed"],
     "sdd_required_when": "feature tiene \"sdd\": true",
     "max_attempts": 3
   },

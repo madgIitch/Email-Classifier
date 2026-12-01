@@ -11,7 +11,9 @@
       "in_progress",
       "review_pending",
       "done",
-      "blocked"
+      "blocked",
+      "shelved",
+      "postponed"
     ],
     "sdd_required_when": "feature tiene \"sdd\": true",
     "max_attempts": 3
