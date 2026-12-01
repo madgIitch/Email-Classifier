@@ -163,7 +163,7 @@
       "priority": 2,
       "sdd": true,
       "status": "spec_ready",
-      "spec_approved": false,
+      "spec_approved": true,
       "dependencies": [
         "S3"
       ],
@@ -181,7 +181,10 @@
         "src/classifier/index.ts",
         "config/systemone-model.example.json",
         "tests/**"
-      ]
+      ],
+      "answers_hash": "sha256:a8ad082352a9b610be4da939434baa56af8e2be8684a6cffc4564d9d319f6d38",
+      "approved_by": "pepe",
+      "approved_at": "2026-12-01T22:53:28.117Z"
     },
     {
       "id": "S6",

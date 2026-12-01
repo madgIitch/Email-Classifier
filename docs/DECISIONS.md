@@ -87,3 +87,16 @@ Decisiones registradas:
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 
 **2026-12-01 · S5 adaptador local** — Runtime por defecto Ollama con API compatible con OpenAI; modelo de partida `qwen2.5:7b-instruct-q4_K_M`, configurable. Salida estructurada con `response_format` json_schema. `useLogprobs` apagado por defecto: la confianza declarada es la base y los logprobs del `destinationId` son opt-in. Detalle en `docs/LOCAL-MODEL.md`.
+
+<!-- harness:S9 -->
+## 2026-12-01 · S9 aprobado
+
+Contexto: se aprobó el spec `S9` (Sprint 9 · Adaptador systemone (Kev y modelos de decisión)).
+
+Decisiones registradas:
+
+- **auth_secrets:** local sin secretos; `apiKeyEnv` opcional sin filtrarse
+- **rollback_compat:** `git revert`; cambio aditivo
+- **tests:** servidor falso determinista y humo manual
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.

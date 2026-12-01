@@ -87,3 +87,22 @@ Adaptador para un modelo de pesos abiertos servido en local (runtime tipo Ollama
 - **edge_cases:** cubierta
 - **ui_states:** cubierta
 
+<!-- harness:S9 -->
+## S9 · Sprint 9 · Adaptador systemone (Kev y modelos de decisión)
+
+Adaptador para modelos de decisión (Kev-4B Q4_K_M; también Laya) servidos por Ollama en /v1/systemone: Choice tipado sobre opciones dinámicas, distribución de probabilidades por bandeja en una pasada y sin generar texto. Mismo contrato ClassificationProvider que S5, para que S6 compare calibración entre Qwen (chat) y Kev (systemone). Prototipo: documentar RAM/latencia medidas en esta máquina como orientativas, no como dimensionado final.
+
+### Scope aprobado
+
+  - `src/classifier/providers/systemone/**`
+  - `src/classifier/index.ts`
+  - `config/systemone-model.example.json`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** proveedor, campo opcional `destinations`, config, confianza = probabilidad elegida
+- **external_contracts:** `/v1/systemone` verificado; sin dependencias nuevas
+- **edge_cases:** vacío, una bandeja, id reservado, truncado, cero bandejas
+- **ui_states:** sin UI; métricas y documentación
+
