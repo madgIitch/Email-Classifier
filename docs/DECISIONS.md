@@ -90,6 +90,8 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 
 **2026-12-01 · S9 adaptador systemone (Kev)** — Segundo proveedor local para modelos de decisión por `/v1/systemone` (Kev-4B Q4_K_M; Laya con el mismo contrato). Confianza = `probabilities[choice]`, no el `confidence` del servidor (que está normalizado por azar y solo va a las métricas). Abstención con la opción reservada `__none__`, configurable. `ClassificationRequest` gana el campo opcional `destinations` para pasar etiquetas sin parsear `instructions`. Las cifras de RAM y latencia son de un portátil de prototipo, no un dimensionado: el despliegue real se ajustará a los recursos de la empresa. Detalle en `docs/SYSTEMONE-MODEL.md`.
 
+**2026-12-02 · API de Jev solo como estimación de coste** — Para el prototipo no se integra la API alojada: Kev funciona igual por `/v1/systemone` y el coste se calcula. Precio publicado 0,042 $ por millón de tokens de entrada, salida gratis (sin confirmar en la web oficial). Medido: 208 tokens de entrada de media por correo con 10 bandejas, es decir, unos 0,009 $ por 1.000 correos. Detalle en `docs/COSTE-API.md`. Hallazgo de la muestra: con las 10 bandejas del dataset Kev acierta 4 de 12 y su probabilidad queda entre 0,2 y 0,5, por debajo del umbral de 0,70; S6 debe calibrar el umbral.
+
 <!-- harness:S9 -->
 ## 2026-12-01 · S9 aprobado
 
