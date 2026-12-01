@@ -196,7 +196,7 @@
       "priority": 2,
       "sdd": true,
       "status": "spec_ready",
-      "spec_approved": false,
+      "spec_approved": true,
       "dependencies": [
         "S2",
         "S5",
@@ -216,7 +216,10 @@
         "config/eval.example.json",
         "package.json",
         "tests/**"
-      ]
+      ],
+      "answers_hash": "sha256:5f24754241217445c9fec2b1c4e901d21528d48a40402b173b85079c0393ea8d",
+      "approved_by": "pepe",
+      "approved_at": "2026-12-01T23:38:11.212Z"
     },
     {
       "id": "S7",

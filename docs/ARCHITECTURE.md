@@ -106,3 +106,22 @@ Adaptador para modelos de decisión (Kev-4B Q4_K_M; también Laya) servidos por 
 - **edge_cases:** vacío, una bandeja, id reservado, truncado, cero bandejas
 - **ui_states:** sin UI; métricas y documentación
 
+<!-- harness:S6 -->
+## S6 · Sprint 6 · Evaluación y comparación
+
+Runner de evaluación sobre el split fijo del Sprint 2: accuracy, macro-F1, matriz de confusión, tasa de abstención, latencia p50/p95 y coste por correo. Informe reproducible comparando modelos locales de pesos abiertos (p. ej. distintos tamaños/cuantizaciones) y registro de proveedores extensible, de modo que Jev (S4) se añada después sin cambiar el runner. Conclusiones en docs/DECISIONS.md.
+
+### Scope aprobado
+
+  - `src/eval/**`
+  - `config/eval.example.json`
+  - `package.json`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** lote, configuración de candidatos, `results.jsonl` como fuente de verdad, umbral 0
+- **external_contracts:** consume S2, S3, S5 y S9 sin modificarlos; CLI y registro
+- **edge_cases:** reanudación, `--limit`, secuencial, clases vacías, sin NaN
+- **ui_states:** progreso en CLI e informe Markdown con métricas y umbral recomendado
+

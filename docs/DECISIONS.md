@@ -104,3 +104,16 @@ Decisiones registradas:
 - **tests:** servidor falso determinista y humo manual
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+<!-- harness:S6 -->
+## 2026-12-01 · S6 aprobado
+
+Contexto: se aprobó el spec `S6` (Sprint 6 · Evaluación y comparación).
+
+Decisiones registradas:
+
+- **auth_secrets:** local; claves no se registran; sin texto de correos
+- **rollback_compat:** `git revert`; calibrar en ajuste, medir en validación
+- **tests:** proveedores falsos y humo manual
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
