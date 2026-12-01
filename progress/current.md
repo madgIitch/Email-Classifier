@@ -1,6 +1,6 @@
 # Sesión actual
 
-Feature: **S9 · systemone-provider** — estado: `review_pending`.
+Feature: **S6 · eval-harness** — estado: `review_pending`.
 
 - agente: sesión
 - rama: `main`
@@ -8,10 +8,10 @@ Feature: **S9 · systemone-provider** — estado: `review_pending`.
 
 ## Siguiente acción
 
-- Revisar el diff del commit `feat(systemone-provider)` y cerrar con `node .harness/spec.mjs done S9` (o `git revert` para descartarlo).
+- Revisar el diff del commit `feat(eval-harness)` y cerrar con `node .harness/spec.mjs done S6` (o `git revert` para descartarlo).
 
 ## Último resultado
 
 | intento | resultado | gate fallido | tts(s) | coste |
 |--:|--|--|--:|--:|
-| 1 | OK | — | 6.5 | — |
+| 1 | OK | — | 6.7 | — |
