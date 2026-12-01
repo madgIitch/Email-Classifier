@@ -5,6 +5,8 @@ export interface ClassificationRequest {
   instructions: string;
   email: Pick<Email, "subject" | "body">;
   schema: ReturnType<typeof decisionSchema>;
+  /** Bandejas permitidas con su etiqueta. Opcional: lo usan los proveedores que puntúan opciones etiquetadas. */
+  destinations?: { id: string; label: string }[];
 }
 
 export interface ClassificationProvider {
@@ -39,6 +41,7 @@ export function createClassifier(provider: ClassificationProvider, threshold = 0
           instructions,
           email: { subject, body },
           schema: decisionSchema(destinationIds),
+          destinations: destinations.map(({ id, label }) => ({ id, label })),
         });
         const decision = parseDecision(response, destinationIds);
         if (!decision) continue;

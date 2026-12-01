@@ -1,0 +1,8 @@
+{
+  "baseUrl": "http://localhost:11434",
+  "model": "kev:4b-q4_K_M",
+  "quantization": "Q4_K_M",
+  "timeoutMs": 60000,
+  "maxBodyChars": 8000,
+  "abstainOption": true
+}

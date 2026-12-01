@@ -88,6 +88,8 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 
 **2026-12-01 · S5 adaptador local** — Runtime por defecto Ollama con API compatible con OpenAI; modelo de partida `qwen2.5:7b-instruct-q4_K_M`, configurable. Salida estructurada con `response_format` json_schema. `useLogprobs` apagado por defecto: la confianza declarada es la base y los logprobs del `destinationId` son opt-in. Detalle en `docs/LOCAL-MODEL.md`.
 
+**2026-12-01 · S9 adaptador systemone (Kev)** — Segundo proveedor local para modelos de decisión por `/v1/systemone` (Kev-4B Q4_K_M; Laya con el mismo contrato). Confianza = `probabilities[choice]`, no el `confidence` del servidor (que está normalizado por azar y solo va a las métricas). Abstención con la opción reservada `__none__`, configurable. `ClassificationRequest` gana el campo opcional `destinations` para pasar etiquetas sin parsear `instructions`. Las cifras de RAM y latencia son de un portátil de prototipo, no un dimensionado: el despliegue real se ajustará a los recursos de la empresa. Detalle en `docs/SYSTEMONE-MODEL.md`.
+
 <!-- harness:S9 -->
 ## 2026-12-01 · S9 aprobado
 
