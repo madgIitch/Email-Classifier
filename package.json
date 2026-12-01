@@ -12,7 +12,9 @@
     "test": "node --test tests/*.test.ts",
     "dataset:download": "node src/dataset/cli.ts download",
     "dataset:prepare": "node src/dataset/cli.ts prepare",
-    "dataset:open": "node src/dataset/cli.ts open"
+    "dataset:open": "node src/dataset/cli.ts open",
+    "eval:run": "node src/eval/cli.ts run",
+    "eval:report": "node src/eval/cli.ts report"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

@@ -92,6 +92,19 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 
 **2026-12-02 · API de Jev solo como estimación de coste** — Para el prototipo no se integra la API alojada: Kev funciona igual por `/v1/systemone` y el coste se calcula. Precio publicado 0,042 $ por millón de tokens de entrada, salida gratis (sin confirmar en la web oficial). Medido: 208 tokens de entrada de media por correo con 10 bandejas, es decir, unos 0,009 $ por 1.000 correos. Detalle en `docs/COSTE-API.md`. Hallazgo de la muestra: con las 10 bandejas del dataset Kev acierta 4 de 12 y su probabilidad queda entre 0,2 y 0,5, por debajo del umbral de 0,70; S6 debe calibrar el umbral.
 
+**2026-12-02 · S6 evaluación (humo con modelos reales)** — Runner en `src/eval/` (uso y métricas en `docs/EVALUACION.md`). Humo sobre `ajuste-1` con `--limit 20` (submuestra determinista, 10 bandejas sin descripciones, Ryzen 7 4800H en CPU, 15 GiB), solo orientativo: con 20 correos un acierto son 5 puntos.
+
+| Candidato | Acc. (umbral 0) | Cobertura a 0,70 | ECE | p50 | Tokens de entrada |
+|---|--:|--:|--:|--:|--:|
+| `qwen2.5:3b-instruct`, confianza declarada | 30 % | 80 % | 0,61 | 7,6 s | 286 |
+| `qwen2.5:3b-instruct`, logprobs | 30 % | 70 % | 0,49 | 7,6 s | 286 |
+| `kev:4b-q4_K_M` | 25 % | 0 % | 0,17 | 5,9 s | 205 |
+
+- Ningún candidato alcanza el 90 % de accuracy sobre respondidos con cobertura ≥ 10 %: el informe recomienda «ninguno». Con estas bandejas, sin descripciones ni ajuste, los tres aciertan poco. La accuracy es parecida; lo que cambia es la calibración.
+- Qwen está muy sobreconfiado (ECE 0,5–0,6): responde casi todo con confianza alta y se equivoca. Kev está mucho mejor calibrado (ECE 0,17), así que su umbral sí discrimina: a 0,70 abstiene todo y a 0,50 responde el 10 % con 50 % de acierto. Con Qwen, el umbral apenas filtra.
+- Siguiente paso, en `ajuste-1` completo y no en validación: probar `--taxonomy` con etiquetas descriptivas, que es la palanca más barata, y fijar el umbral antes de abrir un lote de validación.
+- La latencia es de este portátil en CPU y no un dimensionado.
+
 <!-- harness:S9 -->
 ## 2026-12-01 · S9 aprobado
 

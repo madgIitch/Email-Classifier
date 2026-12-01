@@ -1,0 +1,25 @@
+{
+  "threshold": 0.7,
+  "targetAccuracy": 0.9,
+  "minCoverage": 0.1,
+  "candidates": [
+    {
+      "id": "qwen2.5-3b-declarada",
+      "kind": "local",
+      "config": { "model": "qwen2.5:3b-instruct", "quantization": "Q4_K_M", "useLogprobs": false },
+      "price": { "inputPerMillion": 0, "outputPerMillion": 0 }
+    },
+    {
+      "id": "qwen2.5-3b-logprobs",
+      "kind": "local",
+      "config": { "model": "qwen2.5:3b-instruct", "quantization": "Q4_K_M", "useLogprobs": true },
+      "price": { "inputPerMillion": 0, "outputPerMillion": 0 }
+    },
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "config": { "model": "kev:4b-q4_K_M", "quantization": "Q4_K_M" },
+      "price": { "inputPerMillion": 0, "outputPerMillion": 0 }
+    }
+  ]
+}
