@@ -129,10 +129,27 @@
       "description": "Adaptador para un modelo de pesos abiertos servido en local (runtime tipo Ollama/llama.cpp/vLLM con API compatible, a decidir). Mismo contrato que el Sprint 4; documentar requisitos de hardware, cuantización elegida, y cómo se fuerza la salida estructurada. Registrar latencia y recursos. Al ser un LLM generativo (a diferencia de Jev), documentar cómo se mapea su salida a probabilidades por bandeja (p. ej. logprobs o salida estructurada) para que sea comparable con Jev.",
       "priority": 2,
       "sdd": true,
-      "status": "pending",
+      "status": "spec_ready",
       "spec_approved": false,
       "dependencies": [
         "S3"
+      ],
+      "acceptance": [
+        "`createLocalProvider(config)` devuelve un `ClassificationProvider` válido para `createClassifier` de S3.",
+        "La petición usa `/v1/chat/completions` con `response_format` json_schema generado a partir de `request.schema`, y el cuerpo del correo se trunca a `maxBodyChars` (8000 por defecto) con marca de truncado.",
+        "Una respuesta válida del servidor falso produce una `Decision` aceptada por `parseDecision`; JSON inválido o `finish_reason: length` se devuelve como salida inválida y S3 abstiene tras dos intentos.",
+        "Un error de red, un timeout (`timeoutMs`) o un HTTP no 2xx lanzan `LocalProviderError`; un 404 menciona el modelo.",
+        "Con `useLogprobs` activo y logprobs disponibles, `confidence` es exp(suma de logprobs de los tokens de `destinationId`), entre 0 y 1; sin logprobs se usa la confianza declarada y las métricas indican el origen. `useLogprobs` está apagado por defecto.",
+        "`onMetrics` recibe en cada llamada la latencia en ms, los tokens de entrada y salida, el modelo y el origen de la confianza.",
+        "Si hay `apiKeyEnv`, la clave se envía en `Authorization` y no aparece en errores, métricas ni logs.",
+        "`docs/` documenta el runtime por defecto (Ollama), el modelo y la cuantización recomendados, los requisitos de hardware, el forzado de salida estructurada y el mapeo a probabilidades.",
+        "No se modifican `src/classifier/index.ts`, `src/classifier/decision.ts` ni los contratos de S1 a S3, y `typecheck`, `lint` y `test` pasan sin red."
+      ],
+      "scope": [
+        "src/classifier/providers/local/**",
+        "config/local-model.example.json",
+        "package.json",
+        "tests/**"
       ]
     },
     {
