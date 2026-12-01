@@ -130,7 +130,7 @@
       "priority": 2,
       "sdd": true,
       "status": "spec_ready",
-      "spec_approved": false,
+      "spec_approved": true,
       "dependencies": [
         "S3"
       ],
@@ -150,7 +150,10 @@
         "config/local-model.example.json",
         "package.json",
         "tests/**"
-      ]
+      ],
+      "answers_hash": "sha256:3b0c04097dbce1ce07cc33b830beb74af74b4d969c875b1a597a1eb46757e82c",
+      "approved_by": "dev",
+      "approved_at": "2026-12-01T08:35:15.249Z"
     },
     {
       "id": "S6",

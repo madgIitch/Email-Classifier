@@ -68,3 +68,22 @@ Interfaz Classifier independiente del proveedor: recibe Email + Taxonomy y devue
 - **edge_cases:** cubierta
 - **ui_states:** cubierta
 
+<!-- harness:S5 -->
+## S5 · Sprint 5 · Adaptador de pesos abiertos en local
+
+Adaptador para un modelo de pesos abiertos servido en local (runtime tipo Ollama/llama.cpp/vLLM con API compatible, a decidir). Mismo contrato que el Sprint 4; documentar requisitos de hardware, cuantización elegida, y cómo se fuerza la salida estructurada. Registrar latencia y recursos. Al ser un LLM generativo (a diferencia de Jev), documentar cómo se mapea su salida a probabilidades por bandeja (p. ej. logprobs o salida estructurada) para que sea comparable con Jev.
+
+### Scope aprobado
+
+  - `src/classifier/providers/local/**`
+  - `config/local-model.example.json`
+  - `package.json`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** cubierta
+- **external_contracts:** cubierta
+- **edge_cases:** cubierta
+- **ui_states:** cubierta
+

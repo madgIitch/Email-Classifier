@@ -72,3 +72,16 @@ Decisiones registradas:
 - **tests:** cubierta
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+<!-- harness:S5 -->
+## 2026-12-01 · S5 aprobado
+
+Contexto: se aprobó el spec `S5` (Sprint 5 · Adaptador de pesos abiertos en local).
+
+Decisiones registradas:
+
+- **auth_secrets:** cubierta
+- **rollback_compat:** cubierta
+- **tests:** cubierta
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
