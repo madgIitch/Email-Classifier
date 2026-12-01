@@ -1,0 +1,9 @@
+{
+  "baseUrl": "http://localhost:11434",
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "quantization": "Q4_K_M",
+  "timeoutMs": 60000,
+  "temperature": 0,
+  "useLogprobs": false,
+  "maxBodyChars": 8000
+}
