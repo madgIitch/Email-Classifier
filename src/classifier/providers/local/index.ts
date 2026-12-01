@@ -107,6 +107,20 @@ interface CompletionResponse {
   usage?: { prompt_tokens?: number; completion_tokens?: number };
 }
 
+/**
+ * Ollama (y runtimes con gramáticas GBNF) no aplican `oneOf` ni `type: [..., "null"]`: devuelven solo
+ * `destinationId` o inventan valores. Se aplana a un `enum` de bandejas más `null`; `parseDecision`
+ * sigue validando después la coherencia entre `abstained` y `destinationId`.
+ */
+export function flattenSchema(schema: ClassificationRequest["schema"]): Record<string, unknown> {
+  const { oneOf, properties, ...rest } = schema as unknown as {
+    oneOf?: { properties?: { destinationId?: { enum?: unknown[] } } }[];
+    properties: Record<string, unknown>;
+  };
+  const ids = (oneOf ?? []).flatMap((branch) => branch.properties?.destinationId?.enum ?? []);
+  return { ...rest, properties: { ...properties, destinationId: { enum: [...ids, null] } } };
+}
+
 export function createLocalProvider(config: LocalProviderConfig, options: LocalProviderOptions = {}): ClassificationProvider {
   const doFetch = options.fetch ?? fetch;
   const env = options.env ?? process.env;
@@ -128,7 +142,7 @@ export function createLocalProvider(config: LocalProviderConfig, options: LocalP
           { role: "system", content: instructions },
           { role: "user", content: JSON.stringify({ subject: email.subject, body }) },
         ],
-        response_format: { type: "json_schema", json_schema: { name: "decision", strict: true, schema } },
+        response_format: { type: "json_schema", json_schema: { name: "decision", strict: true, schema: flattenSchema(schema) } },
         ...(config.useLogprobs ? { logprobs: true } : {}),
       };
 

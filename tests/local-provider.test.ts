@@ -7,6 +7,7 @@ import { decisionSchema, parseDecision } from "../src/classifier/decision.ts";
 import {
   createLocalProvider,
   destinationProbability,
+  flattenSchema,
   LocalProviderError,
   parseLocalConfig,
   type LocalMetrics,
@@ -56,7 +57,9 @@ test("works with createClassifier and sends a structured-output request", async 
     assert.equal(call.body.model, "test-model");
     assert.equal(call.body.temperature, 0);
     assert.equal(call.body.response_format.type, "json_schema");
-    assert.deepEqual(call.body.response_format.json_schema.schema, decisionSchema(new Set(["billing"])));
+    const sent = call.body.response_format.json_schema.schema as { oneOf?: unknown; properties: { destinationId: unknown } };
+    assert.equal(sent.oneOf, undefined);
+    assert.deepEqual(sent.properties.destinationId, { enum: ["billing", null] });
     assert.equal(call.body.logprobs, undefined);
     assert.deepEqual(JSON.parse(call.body.messages[1].content), email);
   } finally {
@@ -235,4 +238,12 @@ test("parseLocalConfig applies defaults and rejects invalid values", () => {
   assert.throws(() => parseLocalConfig({ model: "m", baseUrl: "ftp://x" }), /baseUrl/);
   assert.throws(() => parseLocalConfig({ model: "m", timeoutMs: 0 }), RangeError);
   assert.throws(() => parseLocalConfig([]), TypeError);
+});
+
+test("flattenSchema sustituye oneOf por un enum de bandejas más null y conserva el resto", () => {
+  const flat = flattenSchema(decisionSchema(new Set(["a", "b"]))) as { oneOf?: unknown; required: string[]; properties: Record<string, unknown> };
+  assert.equal(flat.oneOf, undefined);
+  assert.deepEqual(flat.properties.destinationId, { enum: ["a", "b", null] });
+  assert.deepEqual(flat.required, ["abstained", "destinationId", "confidence", "rationale"]);
+  assert.deepEqual(flattenSchema(decisionSchema(new Set())).properties, { ...flat.properties, destinationId: { enum: [null] } });
 });

@@ -25,6 +25,8 @@ Campos de `LocalProviderConfig`: `baseUrl`, `model`, `quantization` (informativa
 
 La petición lleva `response_format: {type: "json_schema", json_schema: {name: "decision", strict: true, schema}}` con el esquema de `decisionSchema` (S3). El asunto y el cuerpo viajan como JSON en el mensaje de usuario, separados de las instrucciones. El cuerpo se trunca a `maxBodyChars` con la marca `[…cuerpo truncado]`.
 
+Ollama (y los runtimes que convierten el esquema a una gramática) no aplican `oneOf` ni `type: [..., "null"]`: con el esquema de S3 tal cual, el modelo devolvía solo `{"destinationId": ...}` o inventaba bandejas. Por eso `flattenSchema` quita `oneOf` antes de enviarlo y fuerza `destinationId` a `{enum: [...bandejas, null]}`. La coherencia entre `abstained` y `destinationId` la sigue validando `parseDecision`. Detectado en el smoke test con `qwen2.5:3b-instruct`.
+
 Una salida que no es JSON o con `finish_reason: "length"` se devuelve como inválida (`undefined`). `createClassifier` reintenta una vez y después abstiene.
 
 ## Errores
