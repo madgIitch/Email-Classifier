@@ -1,17 +1,17 @@
 # Sesión actual
 
-Feature: **S5 · local-open-weights** — estado: `review_pending`.
+Feature: **S9 · systemone-provider** — estado: `review_pending`.
 
 - agente: sesión
-- rama: `ccr-e1fcbdce-kpje8m`
+- rama: `main`
 - intentos: 1
 
 ## Siguiente acción
 
-- Revisar el diff del commit `feat(local-open-weights)` y cerrar con `node .harness/spec.mjs done S5` (o `git revert` para descartarlo).
+- Revisar el diff del commit `feat(systemone-provider)` y cerrar con `node .harness/spec.mjs done S9` (o `git revert` para descartarlo).
 
 ## Último resultado
 
 | intento | resultado | gate fallido | tts(s) | coste |
 |--:|--|--|--:|--:|
-| 1 | OK | — | 3.2 | — |
+| 1 | OK | — | 6.5 | — |

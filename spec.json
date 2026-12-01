@@ -162,7 +162,7 @@
       "description": "Adaptador para modelos de decisión (Kev-4B Q4_K_M; también Laya) servidos por Ollama en /v1/systemone: Choice tipado sobre opciones dinámicas, distribución de probabilidades por bandeja en una pasada y sin generar texto. Mismo contrato ClassificationProvider que S5, para que S6 compare calibración entre Qwen (chat) y Kev (systemone). Prototipo: documentar RAM/latencia medidas en esta máquina como orientativas, no como dimensionado final.",
       "priority": 2,
       "sdd": true,
-      "status": "spec_ready",
+      "status": "review_pending",
       "spec_approved": true,
       "dependencies": [
         "S3"
