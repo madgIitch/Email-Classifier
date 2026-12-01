@@ -9,3 +9,6 @@
 
 ## 2026-11-30T23:38:47.931Z — #S3 classifier-core → review_pending
 - 1 intento(s) · agente sesión
+
+## 2026-12-01T08:41:34.459Z — #S5 local-open-weights → review_pending
+- 1 intento(s) · agente sesión

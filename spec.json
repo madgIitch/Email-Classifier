@@ -129,7 +129,7 @@
       "description": "Adaptador para un modelo de pesos abiertos servido en local (runtime tipo Ollama/llama.cpp/vLLM con API compatible, a decidir). Mismo contrato que el Sprint 4; documentar requisitos de hardware, cuantización elegida, y cómo se fuerza la salida estructurada. Registrar latencia y recursos. Al ser un LLM generativo (a diferencia de Jev), documentar cómo se mapea su salida a probabilidades por bandeja (p. ej. logprobs o salida estructurada) para que sea comparable con Jev.",
       "priority": 2,
       "sdd": true,
-      "status": "spec_ready",
+      "status": "review_pending",
       "spec_approved": true,
       "dependencies": [
         "S3"
