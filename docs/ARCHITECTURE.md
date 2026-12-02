@@ -125,3 +125,22 @@ Runner de evaluación sobre el split fijo del Sprint 2: accuracy, macro-F1, matr
 - **edge_cases:** reanudación, `--limit`, secuencial, clases vacías, sin NaN
 - **ui_states:** progreso en CLI e informe Markdown con métricas y umbral recomendado
 
+<!-- harness:S10 -->
+## S10 · Sprint 10 · Conjunto de oro etiquetado a mano
+
+Las etiquetas de ajuste-1 (colas originales del corpus de tickets) se solapan y dan ~30 % con cualquier modelo, cerca de la clase mayoritaria (ver docs/DECISIONS.md, 2026-12-02). Crear un conjunto pequeño (~150 correos de ajuste-1) con una taxonomía reducida y etiquetas revisadas por una persona, utilizable por eval:run sin modificar S6, para medir los modelos con etiquetas fiables.
+
+### Scope aprobado
+
+  - `src/gold/**`
+  - `config/taxonomy.gold.json`
+  - `package.json`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** cubierta
+- **external_contracts:** cubierta
+- **edge_cases:** cubierta
+- **ui_states:** cubierta
+

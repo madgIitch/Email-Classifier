@@ -143,3 +143,16 @@ Decisiones registradas:
 - **tests:** proveedores falsos y humo manual
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+<!-- harness:S10 -->
+## 2026-12-02 · S10 aprobado
+
+Contexto: se aprobó el spec `S10` (Sprint 10 · Conjunto de oro etiquetado a mano).
+
+Decisiones registradas:
+
+- **auth_secrets:** cubierta
+- **rollback_compat:** cubierta
+- **tests:** cubierta
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
