@@ -10,6 +10,22 @@ Plan para pasar de este prototipo a un sistema real de enrutamiento de correos. 
 - Flujo de lotes (ajuste, validación, prueba final) que evita medir con datos ya usados para ajustar.
 - CLI para ficheros `.eml` y flujo de desarrollo SDD con harness.
 
+## Visión general
+
+```mermaid
+flowchart LR
+    P1["1 Datos y permisos"] --> P2["2 Taxonomía real"]
+    P2 --> P3["3 Conjunto de oro<br/>doble anotación"]
+    P3 --> P4["4 Medir y fijar<br/>modelo y umbral"]
+    P4 --> P5["5 Servicio e integración"]:::todo
+    P5 --> P6["6 Piloto en sombra"]:::todo
+    P6 --> P7["7 Mejora continua"]:::todo
+    P7 -.->|nuevos ejemplos| P4
+    classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
+```
+
+Las cajas discontinuas son lo que aún no existe en el repositorio.
+
 ## Pasos
 
 ### 1. Datos y permisos (antes de escribir código)
@@ -45,6 +61,16 @@ Hoy solo existe el CLI para `.eml`. Falta:
 - **Operación**: despliegue (Docker), servidor de inferencia (Ollama o vLLM, con GPU si hay volumen), logs sin texto de correos, métricas y alertas.
 - **Adjuntos e imágenes** (S7): OCR o captioning si son relevantes.
 
+```mermaid
+flowchart LR
+    IN["Sistema de correo<br/>Exchange, Gmail, IMAP"]:::todo --> SV["Servicio de clasificación"]:::todo
+    SV --> CL["Clasificador<br/>modelo local + taxonomía"]
+    CL --> TH{"Confianza ≥ umbral"}
+    TH -- sí --> OUT["Bandeja destino"]:::todo
+    TH -- no --> REV["Revisión manual"]:::todo
+    classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
+```
+
 ### 6. Piloto en modo sombra
 
 - Ejecutar en paralelo sin actuar: el modelo propone y las personas siguen enrutando.
@@ -55,6 +81,35 @@ Hoy solo existe el CLI para `.eml`. Falta:
 
 - Guardar las correcciones humanas como nuevos ejemplos etiquetados.
 - Reevaluar periódicamente con lotes nuevos y vigilar la deriva (productos nuevos, nuevos tipos de correo).
+
+#### Aprovechar las correcciones humanas
+
+Los correos que el modelo deriva a una persona y esta reclasifica son la fuente de datos más valiosa del sistema. Se aprovechan en tres niveles, de menor a mayor coste. Conviene agotar cada uno antes de pasar al siguiente.
+
+```mermaid
+flowchart TB
+    REV["Revisión manual<br/>la persona reclasifica"]:::todo --> LOG["Registro de la corrección<br/>ids, modelo, humano, confianza<br/>nunca texto en logs"]:::todo
+    LOG --> N1["Nivel 1: sin tocar pesos<br/>umbral, calibración,<br/>taxonomía, ejemplos en el prompt"]
+    N1 -->|no basta| N2["Nivel 2: reentrenar el adaptador LoRA<br/>correcciones + muestra de aciertos<br/>confirmados"]:::todo
+    N2 --> VAL{"Conjunto de validación fijo<br/>nunca entrenado"}
+    VAL -- mejora --> DEP["Desplegar y conservar<br/>el modelo anterior"]:::todo
+    VAL -- no mejora --> N1
+    classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
+```
+
+**Nivel 1, sin tocar pesos (empezar aquí).**
+- Recalcular umbral y calibración (ECE) con `eval:run`.
+- Revisar la taxonomía: si los humanos reclasifican siempre entre las mismas dos bandejas, se solapan o están mal descritas.
+- Añadir ejemplos al prompt o recuperar los más parecidos. No requiere entrenar.
+
+**Nivel 2, reentrenar el adaptador.** Kev es un LoRA sobre Qwen3.5-4B, así que es viable. Riesgos:
+- **Sesgo de selección**: los correos derivados son los difíciles. Mezclarlos con una muestra de correos que el modelo resolvió solo, confirmados por una persona.
+- **Ruido en la etiqueta**: una reclasificación humana no es verdad absoluta. Medir el acuerdo entre anotadores (paso 3).
+- **Bucle de retroalimentación**: si solo se corrige lo dudoso, no se ven los errores seguros. Auditar una muestra aleatoria de lo que el modelo respondió solo.
+- **No medir con lo que se entrena**: reservar un conjunto de validación fijo, como ya hace el repo con los lotes.
+- **Datos personales**: mismas aprobaciones que el paso 1, y conservar el modelo anterior para volver atrás.
+
+Merece la pena solo con volumen suficiente (del orden de cientos o miles de correos corregidos), cuando el nivel 1 no dé más y después del piloto en sombra.
 
 ## Orden y esfuerzo orientativo
 
@@ -76,3 +131,5 @@ Abrir cada uno con `node .harness/spec.mjs interview <id>`; ninguno se implement
 3. Conector de entrada con el sistema de correo.
 4. Servicio de clasificación con salida a bandejas y revisión manual.
 5. Piloto en sombra y métricas de comparación con la decisión humana.
+6. Registro de correcciones humanas: guardar la decisión del modelo junto a la de la persona, con ids y sin texto de correos en los logs.
+7. Pipeline de reentrenamiento del adaptador con las correcciones, con conjunto de validación fijo y vuelta atrás al modelo anterior. Depende del spec 6 y del volumen de datos.
