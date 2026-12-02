@@ -2,7 +2,7 @@
 
 Prototipo que decide **a qué bandeja o departamento derivar un correo** a partir de su asunto y su cuerpo, o se **abstiene** cuando no está seguro. Compara modelos de decisión y de pesos abiertos que se ejecutan **en local**, sin enviar correos a servicios externos.
 
-> **Estado:** prototipo. Solo texto (sin imágenes). Las cifras salen de un conjunto pequeño etiquetado por el agente y sin revisión humana; sirven para comparar modelos, no como promesa de acierto con correos reales. Ver [Resultados](#resultados).
+> **Estado:** prototipo. Solo texto (sin imágenes). Las cifras salen de un conjunto pequeño etiquetado por el agente y aprobado en principio por una persona (sin corregir etiqueta a etiqueta); sirven para comparar modelos, no como promesa de acierto con correos reales. Ver [Resultados](#resultados).
 
 ## Prueba rápida
 
@@ -37,7 +37,7 @@ Con umbral 0,40 Kev responde el 80 % de los correos con un 96 % de acierto sobre
 
 **Límites, sin adornos**
 
-- Las etiquetas las propuso el agente y ninguna está revisada por una persona (`reviewed: false`).
+- Las etiquetas las propuso el agente y el dev las revisó y aprobó en principio (`reviewed: true`), sin una segunda anotación independiente: no se ha medido el acuerdo entre anotadores.
 - El conjunto es pequeño y desbalanceado (74 de 132 son soporte técnico) y sale de `ajuste`: no es una prueba final.
 - Con las 10 colas originales del corpus (que se solapan) todos los modelos quedaban en torno al 30 %. Eso apunta a la calidad de las etiquetas, no solo a los modelos.
 - Latencias medidas en un portátil con CPU (Ryzen 7 4800H, 15 GiB), no un dimensionado.
@@ -92,6 +92,6 @@ Este repositorio es **privado** y versiona solo los derivados pequeños: `data/p
 
 ## Pendiente
 
-- Revisión humana de las etiquetas de `gold-v1` y un lote de validación etiquetado igual para una cifra defendible.
+- Un lote de validación etiquetado igual para una cifra defendible.
 - Taxonomía y correos reales de la empresa (sustituyen a los de ejemplo con solo cambiar la configuración).
 - Adaptador Jev (S4, apartado: falta acceso a la API) e imágenes (S7).

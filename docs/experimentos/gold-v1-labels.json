@@ -6,770 +6,772 @@
   {
    "id": "000a225924b3e89d7e122b7b5adf94c4f17609a1939b58b8fb3329b1285defef",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "003e5dbb05090e9151a5da0a45281b3539aa94f1495f9e9f90fafc94418d0ed4",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "018fca23c0ee379e055586a2a8e0ecdb6a6c65c16372d78680e011ac09f357b8",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "02855f160c9ecb17a749e627244a56b51e56b2281bb6477462987bb5d158f1c3",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "03b75f8c9c07514e7ce4f9a64349a595454ea9e38ef9ef39e96465dfe8cc41e1",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "0613316bf0cc4f3da4870b63bbc47cf68408bc0ef66a0bb53ed1a75601531364",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "06bbde81f6e96fc18fc89994cfe678ba73a728e8ac6dd6976ccd9c5072f624e3",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "0805a91d0cd08be6ec350070f3a19069ec2380e1249237cbbc7cf4f250b984b1",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "0a0eefa728670598a993b8edb2c43f8449acb20b5da8b266be962ac979401c35",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "0f73209c87dfcf6bee1686acfaacabb0188b63444e217dd1bdd68bee0704736b",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "11c42dcc1578e273b84a590c1517994002091bfa2adee0012e1ab13b149dd624",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "136b19ce8660eb625c71722cb41da388cbd6a0b0d91aa5f83c0ee59367e6b817",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "17472b1b7b65d18e0d4ee338b1642a274dd90817b2144ef612f322fa56a369bd",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "199c026ca0215a731c9655a2ee44e949a57f0391f9b535ab60fd0f7b0ebc0cbc",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "1c54f9a031754a7835c53481ee0360040f5139875fc9c3e8eb33e1279c54be57",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "1d9b075e074a82edb7b6e72694d9ffdc106455befaf79b9c95badd05883dbcfd",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "1e675985f7e4ae5cbfe6663e17e78dd367db1cae51127a179c91fa75ae99a3cf",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "1fafc9aa962f5c7540a86b5f237586f41d0fa683deaae570080e0279c1508e9f",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "20500950ca985f82907278e973cbab6c3aec66ca70f90d39487240b369c14142",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "22bc62c5c9ab67ed60a07aeef558585191dfdec2709394061d39e0e8ad3a0fe2",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "23fced6c870b61e9a92ede9aaca7b3fc430790ee8366f390562a977fb6235b11",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "26d9eafe8c6441c420d76cc2132ec34c388bc505f2431b8d27c3ae2b7a6bc80c",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "27b5c5749efa3f2020c2880cd7d47301f78c567104b017827637aa9c40364e97",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "28f86043d4a9863c16a20ce3f3b6b7490aef121e58f57dff75ce40e436c84ab6",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "2c127e18a2d197f14f495792c5199d97362c127aad100948477691a73a6fc54e",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "2d82880bc9e4be8d2db50e41013f1b6f42d3c8f18ba27504416e18fbd60d60ce",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "2ef9d170b938b528986c270eef86801d845d25c451aec0506b73c68f9da14225",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "30a7c3e63871040b7d1bb103e919e93d118de123b89f5c94f6a23f34cae009fc",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "319882689cf6d94debe33523ed389f50ad43d2eb870039b6e15d0e537a37620a",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "32d9da31fe939f013a5c2f03869b55e69f700d171d4aaee405ee9861f96021cb",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "33386cc53694a557d35a363a5492a7bb1422c834159038ad0096eb8d6b47cc2a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "33b66d9fe96de2fb17c34c6d74bf364beb6e4626618384d6860950df572379cf",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "356bf20c4f148b8484675d060b7b576402e4104c2b45b9d0a1c0a9f88eb8abd9",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "379f6ca7ddfe97543f369ecd4f8ea85f2277a232979ee2c18a4176e7225c72c7",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "386c30b7854061f421903362ebbbe0b8f7ea65a11ee612d4935433c8d7f755c8",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "3a01ec6059ea920d34eba8c3bf5b6f776763bf678956552c2edb096a7413aa1a",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "3c345c4e34e866954188c496829cdd5bc2b52099ec12939b36371d5d89bfc596",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "3dd4c9dd69744c1df5cd3ba39c6c61709fae4a0116c214abd17aca8ba9dd6791",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "3f13ea03aa30cf7b106774c7979b45344f9c326fb04e7f11a1b4ec2022c628fb",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "3f7290e036a33b00c081d8b5c9b1cbc855fa1c2cb93cad363ef4e01260cafa93",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "420ef80d99ae2b68dd95e0e7d95fe4542e390ec3fceb180637c7ec81c3c9d1d6",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "43f4952a028dce08a208821e6bbc74e18df1b75ffb50abd91f3322accf85391a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "449e8ffa2f0012b25c8e0612519056ab831098482458b501f56c7788c2baf6f3",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "44eddd7c22b899210222bac09401f45c1d6fb75326c8df0f5734e8677998b81c",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "4589ec78dcf1bf24ed3a7cbde1704aa364874afcea8720918d6a43c8f94a18e7",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "46f149c8d27613c45a6caefd96d20e6274729c8a9cc6e4822480ec6b136fcf65",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "491d98797bf1473b8d6f21147a264722712d350fafbcdc1a8bac3fe70217cd79",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "4a79b8e3020d454c908406a06a83d5e4e3784a6424bc999006ac697d14ef76fc",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "4c7d8b81580cb7a1e921b7dcafac036f9bcdc397ebabaa7b2477bae6e15f6b1b",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "4eb20d11d8e4ac94a677607e2391dc641e307ef2b06d1be206508c723c935f2a",
    "destination": "human-resources",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "501b227dd8a45f423e45cc8a3a17c7f59276a62e5d5a8a47678818bd88465d55",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "51cfa51df7f1783bf347a2ea3ed821d4be0f6f94623c463a9d77033096be7146",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "537fe920b228b8e9f4037cd4dd14be36ca6019ea10841cd872ba75d17a3aa55f",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "55316b979691056a7536b8f7bc207cf9c7400644eebc199cdb18a1ffbdd639ee",
    "destination": "general-inquiry",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "55d83bca79c3eef56b22d31ea5ff320b186e0b3f816a9b7fdca02a1e46342720",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "573b973dade1c9d50cd39d85da70b4becf25fb7db5b2bbda518b2300d578ca0f",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "590110235ee8202754d84f143ce19d1f275a3384384fcedc24dc0aa059ac003a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "59f38f2e0cee23bead7d1b604815298920c5a2b448aa3120f6b4d08bdd7705bd",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "5c85c623a2f75fd622bacf2ce79da59536d9b3c6861f65f1a37e52c0bfde3dff",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "5ce4f9576be891df249e9f6721ee47d01463be55a9e809f2b7062c0bd2ffcca4",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "5d89350fe95cc8137bc01c5dced2119bcc508620a899ea2baba8de2ecb065c64",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "5efd4fe5913855cb46cc4d355f878c78a9957cebc0fbea02e50677fb0cb0b13e",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "60b2ecbe11bd0432035a02dea1def0250e5465a4a728e8af6e694baf00a00226",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "62636108be8bf2500c8ab3f7318ccb2eb356e4ac1d9a86752c01e66cd0d93c8d",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "642c3a62f4276bc695f3140cf99c8ae33a3ad06bb64fe01822fe09d3afabfcb6",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "654674d259e04e33967522185479e0d04fbe3d2d3c17c51d1618741f589420c1",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "668e04a0d4fd372bad48e9483343e5c69e49a0970b3769daf520f6b23569a7fc",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "67ef9d769101b460188d2799ad175d28b7a82291eb4c7f3ac1908689ecdd9cf1",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "6913978118d00b4727c595e847f0286ba9b5a2258165c36ddb32b6de501489fe",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "6bb33ae2f137c2b2eafba2d3c0e43bc9b20ac0b87f4e39ed7fb6794ad8fad8e3",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "6c622f8e033e9b662a834dbfb4f801b97090fb0e0625431c4b0bc4b08dbbd201",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "71e3934074355616aeda9234fff7a9e06f0c0da35b2e3b2b5539ede696728a84",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "7304318b384ecf367a9469a038a4f71c95424b5bdc00cbe363631a9fffd9999a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "77001abc6445d7a09285c610642dd61c35af4a86702e28d426b92813a858963f",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "7963e2d8b68d4e7af96deb93825cfc21acee8ca85f5401279a86ddb704cf8ed7",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "7a9d4f112858947f29c1176b98bacb1b81b595de675fb8a64309952675e65b3f",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "7df3d4f2ff48a3a7489ffdd43bd70a2c361b944b4b679096a449922b8cc16ee3",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "81a7467b3d1cec435730416f97dd88fa21f482a5bafe25ce48b46b1b224ebe57",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "8329a0af6cb190181ae22b4cddf6fa75804213e8a6b2cfa343bbfa7783763ef3",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "84a5207fce8850857c1538611dada26d6015b425e73df199b6c1852311a2fc0e",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "8606fd5a3a2065b0716912361787ba205f1ad79db7500e302759b144e86370e8",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "87a65a791fee4fe541ea42fa80c4d5f1f498a19e8bde0268fb411ea356031208",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "8a81fdfd7c0d01a8fdc9bc2534a87905e9a15ec6f13c60f9875b968b97713795",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "8e0239bf09d9554376e37c2bde61b55dbffa9b8bd710cc4ef8cb236021764f08",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "8fc9a2149db0043fdd4c6d2201fdb20b55de3b258b2aca754fa24eaee4395905",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "910af247500f9a8e228cd855aeefd1914762a43d77ac6ab093f9edd7917838b5",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "9260997e00b6ff2ce4b31a63907bea23437f7b0d106a26233f9c9f9c5e50e387",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "934aa074e5589c95b5e3ced41276006e8935d61df6674bc9873aeef5f1eb627f",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "948a10a64b789a70241a762352c497226fee6b826803e592f736e70965388543",
    "destination": "general-inquiry",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "96e8befa59bda50cf5eadc881a744700a6c30711f5c36530bd1e183bd4ef2dd7",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "9865d8c816979ae47471257ef683aa5fca5d9a366660dcdf0f9c86ec4de63f7f",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "99a4d4af1cb4077d90411cfe9cfa7149e8a65bfb18855b274137d959724f520e",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "9a0030459e892fac3d610d3dff9029a741de3dc5b40cd3e005ae795757e08a33",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "9c157a7108bc40a66f81c0deef36dbccf37a5c11144fa050005c45a525f28920",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "9de28bea3654913c61bb48025934f006a25aa2e325678fa53de669fedef5e750",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "9e82e37716a50600f9dff0110745755a4e3c4708024df1b1da25c1d40e9ed885",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "a17cce700dc2f495f1212fdafcbb2aef8ee58ce37aaffcaf8ca5c574b59eb7bf",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "a228ed164c801fc7010a05f3b3249a265003aad99ea4d355cb0112232ac0070a",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "a48b281d993bbecc82595cbfa3811b4aaa380440d9ea0907b48db05c8d7bd1fc",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "a5bd723006f4945f22fd35a88d1f4707f4df6dfdceb1618d957196de6916840a",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "a91706d5e767ae160646903034d597592efad8af779207af93e0e75f20d358fd",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "aa848d1eb286fcb41adcb9c9f1503460cf8b668d4b0a708e3236ffe2f1543d89",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "ab4c3f6e92acaefc83308668d35a2c49c4e1b5dadbb21e9cf4f7fc42a793abed",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "ae5097efe8e8aed79e5287f0fc81e7bbe30868940a0941dafb10e4c463ed887a",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "b25f3771487e71fabf0944da68434899ad85eaa81457b88166d64236761ea59a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "b5dd8985a2c8bd36122722121404d24b2b330e664c9de1be2c3d29429dc63410",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "b79c0a3d68ca97dbed60fbbf514d9f40fe788bde7b704ba9c62df9d038094423",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "bae16d12daf01eaaf91ea10e60047a5a4357e0258bd64674d041cdb1765f4b41",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "bd63016767b55abe59d3f26a7ef399ed12e8a887991119db9ea7b002eab2e8a3",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "becabe07f9d63fec70592a4b6457a458fc739f93bb633f999c20cdaa4b7f38b1",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "bf9eee3e963e437ee1ba59c072c75eccc5c895da3e6d802b3186ef1723899dff",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c0e81f1a458b6e2b8ffff3e6f55d4e9f2e33e17409da5603c2371e392fc93aca",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c1dcfbe97eb888b6f77bcffc49be5a2fbd0488b87896e7452f3d81bc271fd2e9",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c32586a73a589ca94caa89a2c4a2012edcb5358676c5e33f4e32ec5eac127aa5",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "c47e63d8b7118581559745337412c3267b4d7ecde66091d6afc268345d2a36d0",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "c5a8b7a9a5e448c218dd13c99f5113228be9bbffdaf135a89f5b935ba77d418d",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c8561cc73b88f90235908619f4ab7722263c02cf2bb4892c75a8d9fe45905486",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "c8be083e998b8e78571727636ab2bed7c8adf32330fe31c325d67a65237d1c11",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c976f2eb1a835d08866276aa93d68470c871cec0e2286a0618576092cd2048a8",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "c9dfcb9f569dcc85386bc419eb651098a06fc59b08f93670fb32524093a38185",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "cc23fd06bc62a17e25384d0c9295a5930381b0056a9164cd2da5df6d6329d2aa",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "cd04a29a750c15bb0d0626dfc5e33920c7c8df5f1f16218ebd6676559e47b357",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "cea6bb6dbafec51d19dccc393f0dd9402dd6739abfa4747fd1a6b62d3a1bc89b",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "d00d0c1075823cc48eaf128b8b59a394e331fcee84b95d3c5d13c57798945ee9",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "d3d47356876154eeb21344731666c7fc559c8464209a7554b1cf986f6f2bcc73",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "d5289badbc0f2093855fac10f5c6273e43c543d1ad7331970504fa73720714d4",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "d765c0df70120d0e2af5cd28b4b290bb0409bf3f40b43820d93560e97ffd0c78",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "d92aaf6fba65688b2ad91748274f2d079e4dc924c3193f8014dfa535b9e01206",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "db358f938813511b3e772d2c72fb1d5b7b7a5699a13aa337947cdcfa9cd37850",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "dcda8ddd79fbbc64cd07b86b8c5ece2e93b2dae13e2f263008f1fbebd3e50ff6",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "dde0e225c6a1fc1ba2b6560be3d6ef0845cd9b726e9fd5fa82dc9f41f68f86c9",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "dfac10d793d8331065e19fcb7997847160a44df42fb13b137ce5205c11364769",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "e1e79762467f1157eee0737603a71e3b27e9bb65b529ca8b106acfb2898714c4",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "e33b1c65b08e76f7e0df63cd9a20a9bfca697f8246c2a514d0214f918f932fdc",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "e3cf55b7aa653867f616676a5c4198624f0af2bf46e64d15734a9f047462228a",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "e50608006ec7fea2fde963754623c6b9edbbc886b271c6892f3de5a5191b7c2a",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "eb4fd90986fa5e04622c273141a530077667c15eaf9ae0a77c284b6504098f65",
    "destination": null,
-   "reviewed": false,
+   "reviewed": true,
    "note": "ambigua: descartada"
   },
   {
    "id": "ef27e9be868a10f6c68f3e88ab4bde0fb4acd983879b57a755aee1ca44ceace6",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "eff6171b5a0f1e75a4f509d50cb6c599cc06a590d990144800af4ec9b42c59f0",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f14431d5722ce79285e5042532a94443b3ddb09885978f49c87910254dde165d",
    "destination": "billing-and-payments",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f22f4198e3c17412376983ce64702095fbab5136c7d5aae0442c99e90074a738",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f341d19a81043cc1a0951a3595a6a2fed485c3c71dd747324ce1136a3c0d458c",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f3b0b8e9cf77a46a446da80e105db5d16bef9ace961794eb10b1deca0ff6ad50",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f5054d7f868be22c934861baeca2f70734d24e03a8595e859cbc89b9f1a038dc",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f699fb2b1634e2f7b9be72f4cf833255d8115aa69b98af9ce7c106307412a988",
    "destination": "product-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f6e862059cb3322d58b765c53b2332132926cb3fd3026697facd8584012b2f53",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "f8935f250e72bb37419edbc5515669ed60f56a99cc5d5941c14f911ac23c8745",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "fafe1f4054b99e2445682f3e755f10f3ee4a51623cc82173137ac0594fef0c15",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "fc900acd6b0838d980e34842ed50f4db4ee7acca05ba07233bdb059f5bc41794",
    "destination": "technical-support",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "fe1c74c2c3587b1f3e22311510123c9f68f6c8a3a370dfe020b1bb8933fba1a9",
    "destination": "sales-and-pre-sales",
-   "reviewed": false
+   "reviewed": true
   }
- ]
+ ],
+ "reviewedBy": "pepe",
+ "reviewNote": "Revisadas y aprobadas en principio por el dev el 2026-12-02; sin corrección de etiquetas individuales."
 }
