@@ -1,10 +1,32 @@
 # Arquitectura
 
-El proyecto prototipa el enrutamiento de correos a bandejas configurables. El equipo usa una taxonomía de ejemplo para desarrollar el clasificador y prepara corpus públicos para evaluar su comportamiento de forma reproducible.
+El proyecto prototipa el enrutamiento de correos a bandejas configurables: dado un correo (asunto y cuerpo de texto), un clasificador devuelve una `Decision` con destino, confianza y justificación, o se abstiene. Corre en local y compara modelos de forma reproducible.
 
-- `src/domain.ts` define los contratos de correo, taxonomía y decisión. Los adjuntos pueden incluir nombre y tipo MIME. Una abstención tiene destino nulo y la confianza debe ser finita y estar entre 0 y 1.
-- `src/taxonomy.ts` carga un fichero JSON local y valida destinos con identificadores únicos. `config/taxonomy.example.json` muestra el formato.
-- S2 usará estos contratos para normalizar correos etiquetados y reservar lotes de evaluación. S3 validará las decisiones en ejecución.
+## Flujo
+
+```
+.eml ──► src/classify/eml.ts ──► Email ──► createClassifier (S3) ──► Provider ──► Decision
+                                              │  umbral + abstención      ├─ local      (S5, chat)
+ lote JSONL ──► src/eval (S6) ────────────────┘  validación del esquema   └─ systemone  (S9, Kev/Laya)
+ (S2 / S10)         └─► results.jsonl ──► informe.md / informe.json
+```
+
+## Componentes
+
+- `src/domain.ts` y `src/taxonomy.ts` (S1): contratos de correo, taxonomía y decisión. Una abstención tiene destino nulo y la confianza es finita en [0, 1]. La taxonomía se carga de un JSON, nunca está fijada en código (`config/taxonomy.example.json`).
+- `src/classifier/` (S3): `createClassifier(provider, umbral)` construye el prompt desde la taxonomía, valida la salida y abstiene por debajo del umbral o ante un correo en blanco. Los proveedores solo implementan `decide()`.
+- `src/classifier/providers/local/` (S5) y `systemone/` (S9): adaptadores de modelos locales. Los proveedores se resuelven por `kind` en el registro de `src/eval/config.ts`, que admite más tipos (por ejemplo Jev) sin tocar el runner.
+- `src/dataset/` (S2): descarga verificada de los corpus, lotes reproducibles (ajuste, validación, final, reserva) y registro de aperturas.
+- `src/eval/` (S6): evalúa candidatos a umbral 0 y guarda `results.jsonl` (solo ids; fuente de verdad). El informe se regenera desde él: accuracy, cobertura, macro-F1, matriz de confusión, ECE, latencia, coste y barrido de umbrales.
+- `src/gold/` (S10): construye un conjunto etiquetado a mano con una taxonomía reducida (`config/taxonomy.gold.json`) que `eval:run` acepta tal cual.
+- `src/classify/` (S8): CLI y parser MIME propio para clasificar ficheros `.eml` (solo texto).
+
+## Restricciones conocidas
+
+- Solo texto: las imágenes y adjuntos se ignoran (S7 pospuesto).
+- Los datos viven en `data/` (ignorado por git, corpus CC BY-NC). El repositorio no contiene texto de correos.
+- Calibrar umbrales y etiquetas sobre `ajuste` y medir en `validacion`; un lote usado para ajustar se retira de la evaluación.
+- Las cifras actuales (ver `README.md` y `DECISIONS.md`) no están validadas con correos reales.
 
 <!-- Los specs aprobados se anexan debajo con marcadores harness:<id>. -->
 

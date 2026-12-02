@@ -12,6 +12,9 @@
 - Comprobar tipos con `corepack pnpm typecheck`.
 - Ejecutar ESLint con `corepack pnpm lint`.
 - Ejecutar las pruebas con `corepack pnpm test`.
+- Clasificar un `.eml` con `corepack pnpm classify -- fichero.eml` (ver `docs/CLASIFICAR.md`).
+- Evaluar con `corepack pnpm eval:run` y `eval:report`; construir el conjunto de oro con `gold:sample` y `gold:build` (ver `docs/EVALUACION.md`).
+- Las pruebas son deterministas y no usan red ni modelos; los humos con modelos reales se registran en `docs/DECISIONS.md`.
 
 ## Preparar el dataset de S2
 
