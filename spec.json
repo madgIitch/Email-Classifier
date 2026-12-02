@@ -241,7 +241,7 @@
       "description": "Recorte de S8 sin datos reales: CLI mínimo que lee uno o más ficheros .eml (solo texto: asunto y cuerpo), los clasifica con el mejor candidato medido en S10 (Kev con taxonomía reducida y umbral 0,40) y muestra destino, confianza, abstención y latencia, con documentación de uso. La sustitución de taxonomía y el ajuste con correos reales de la empresa quedan fuera hasta recibir esos datos. Ya no depende de S7 (imágenes).",
       "priority": 3,
       "sdd": true,
-      "status": "spec_ready",
+      "status": "review_pending",
       "spec_approved": true,
       "dependencies": [
         "S6",
