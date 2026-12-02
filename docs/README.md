@@ -7,6 +7,7 @@
 - `EVALUACION.md` — runner de evaluación, métricas, informes y conjunto de oro.
 - `SYSTEMONE-MODEL.md`, `LOCAL-MODEL.md` — modelos servidos en local y requisitos de hardware.
 - `COSTE-API.md` — estimación de coste de un proveedor alojado.
+- `IMPLANTACION.md` — plan para llevar el prototipo a producción en la empresa.
 - `experimentos/` — taxonomías y etiquetas de los experimentos (sin texto de correos).
 - `ejemplos-eml/` — correos sintéticos para probar el CLI.
 

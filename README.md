@@ -156,6 +156,7 @@ Este repositorio es **privado** y versiona solo los derivados pequeños: `data/p
 - [`docs/EVALUACION.md`](docs/EVALUACION.md) · evaluación, métricas y conjunto de oro
 - [`docs/SYSTEMONE-MODEL.md`](docs/SYSTEMONE-MODEL.md) y [`docs/LOCAL-MODEL.md`](docs/LOCAL-MODEL.md) · modelos y requisitos
 - [`docs/COSTE-API.md`](docs/COSTE-API.md) · coste de un proveedor alojado (Jev)
+- [`docs/IMPLANTACION.md`](docs/IMPLANTACION.md) · plan para llevarlo a producción en la empresa
 - [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md) · convenciones y preparación del dataset
 - [`HARNESS.md`](HARNESS.md) · flujo de trabajo por specs
 
