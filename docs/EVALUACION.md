@@ -48,3 +48,19 @@ El informe incluye también el desglose por idioma, el barrido de umbrales de 0,
 - Latencia y recursos son del hardware de la ejecución (se registra en el informe), no un dimensionado: el despliegue real se ajustará a los recursos de la empresa.
 - Las cifras de una submuestra con `--limit` son orientativas; con 20 correos un acierto cambia 5 puntos.
 - El tokenizador de cada modelo cuenta distinto; el coste con otro proveedor es una aproximación.
+
+## Conjunto de oro (S10)
+
+Las colas originales de `ajuste-1` se solapan (ver `docs/DECISIONS.md`, 2026-12-02) y limitan la accuracy de cualquier modelo. S10 crea un conjunto pequeño con una taxonomía reducida y etiquetas revisadas, que `eval:run` usa sin cambios.
+
+```
+corepack pnpm gold:sample -- --batch ajuste-1 [--size 150]      # data/gold/candidates/candidates.jsonl (local, sin la cola original)
+# etiquetar: docs/experimentos/gold-v1-labels.json  (id, destination | null, reviewed, note)
+corepack pnpm gold:build -- --batch ajuste-1 --labels docs/experimentos/gold-v1-labels.json [--force true]
+corepack pnpm eval:run -- --config config/eval.example.json --dataset data/gold/gold-v1 --batch gold-v1 --run gold-v1
+```
+
+- **Taxonomía** (`config/taxonomy.gold.json`): 7 destinos por intención. `technical-support` absorbe incidencias, caídas, errores y red (antes `it-support`, `service-outages-and-maintenance`); `product-support` absorbe consultas de uso, integración y buenas prácticas (antes `customer-service`).
+- **Etiquetas**: las propone el agente leyendo cada correo; una persona marca `reviewed: true` en las que confirma. `destination: null` descarta un correo ambiguo en lugar de adivinar. Solo entra un correo por `groupId`. El texto de los correos nunca va a git: en el repositorio solo están ids y destinos.
+- **Reproducible**: el mismo fichero de etiquetas genera los mismos ficheros byte a byte. Una salida existente exige `--force`.
+- **Limitaciones**: sale de `ajuste-1`, así que sirve para ajustar y comparar, **no como prueba final**. Si ninguna etiqueta está revisada, `gold:build` lo avisa. Las clases con menos de 5 ejemplos se avisan y su F1 se excluye del macro-F1. Con una clase dominante (`technical-support`), compara siempre con la clase mayoritaria.

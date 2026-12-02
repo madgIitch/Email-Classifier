@@ -156,3 +156,16 @@ Decisiones registradas:
 - **tests:** cubierta
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+**2026-12-02 · Humo sobre el conjunto de oro `gold-v1` (S10)** — 132 correos de `ajuste-1` (de 150 muestreados; 18 descartados por ambiguos) con la taxonomía reducida de 7 destinos (`config/taxonomy.gold.json`). Etiquetas propuestas por el agente y **ninguna revisada aún por una persona** (`reviewed: false`). Clase mayoritaria (`technical-support`): 56 %. `returns-and-exchanges` sin ejemplos; `general-inquiry` (2) y `human-resources` (1) por debajo de 5.
+
+| Candidato | Accuracy (umbral 0) | Cobertura | Acc. respondidos | Macro-F1 | Abstención | p50 |
+|---|--:|--:|--:|--:|--:|--:|
+| Kev (`kev:4b-q4_K_M`) | 88,6 % | 97,7 % | 90,7 % | 0,735 | 2,3 % | 5,4 s |
+| Qwen 3B, confianza declarada | 44,7 % | 64,4 % | 69,4 % | 0,460 | 35,6 % | 8,1 s |
+| Qwen 3B, logprobs | 44,7 % | 64,4 % | 69,4 % | 0,460 | 35,6 % | 7,5 s |
+
+- Con etiquetas por intención y clases que no se solapan, Kev supera con holgura la clase mayoritaria (88,6 % frente a 56 %). El ~30 % anterior se debía sobre todo a las etiquetas de `ajuste-1`, no solo a los modelos. Qwen 3B sigue por debajo de la mayoritaria porque se abstiene en el 36 % de los correos.
+- **Umbral para Kev**: su confianza vive en una escala baja. A 0,40 responde el 80 % con un 96 % de acierto sobre los respondidos; a 0,50, el 61 % con un 97 %. El 0,70 de `config/eval.example.json` es demasiado alto para Kev (cobertura del 22 %) y conviene fijarlo en ~0,40 para la demo. Qwen no alcanza el 90 % con ningún umbral.
+- **Sesgos y límites**: etiquetas del agente sin revisión humana, conjunto pequeño y desbalanceado (74 de 132 son soporte técnico), sale de `ajuste` y no es prueba final. Las cifras de `product-support` y `sales-and-pre-sales` son las más frágiles: Kev se abstiene en la mayoría de ellas a umbral alto. Con estas reservas, las cifras sirven para comparar modelos y no como promesa de acierto en correos reales.
+- Siguiente paso: revisión humana de las etiquetas y, para una cifra para la empresa, un lote de validación etiquetado igual y abierto después de fijar el umbral.

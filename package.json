@@ -14,7 +14,9 @@
     "dataset:prepare": "node src/dataset/cli.ts prepare",
     "dataset:open": "node src/dataset/cli.ts open",
     "eval:run": "node src/eval/cli.ts run",
-    "eval:report": "node src/eval/cli.ts report"
+    "eval:report": "node src/eval/cli.ts report",
+    "gold:sample": "node src/gold/cli.ts sample",
+    "gold:build": "node src/gold/cli.ts build"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

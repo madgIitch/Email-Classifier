@@ -1,0 +1,11 @@
+{
+  "destinations": [
+    { "id": "billing-and-payments", "label": "Billing and Payments: invoices, charges, payment problems, refunds and subscription billing" },
+    { "id": "general-inquiry", "label": "General Inquiry: generic questions, feedback or messages that fit no other team" },
+    { "id": "human-resources", "label": "Human Resources: employment, payroll, leave, hiring and internal staff matters" },
+    { "id": "product-support", "label": "Product Support: how to use, configure or integrate a product, best practices and advice" },
+    { "id": "returns-and-exchanges", "label": "Returns and Exchanges: returning, replacing or exchanging a purchased product and warranty claims" },
+    { "id": "sales-and-pre-sales", "label": "Sales and Pre-Sales: quotes, pricing, demos, licences and questions from prospective customers" },
+    { "id": "technical-support", "label": "Technical Support: incidents and faults: errors, crashes, outages, slow performance and network problems" }
+  ]
+}
