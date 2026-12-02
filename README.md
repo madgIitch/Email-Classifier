@@ -23,6 +23,76 @@ docs/ejemplos-eml/presupuesto-demo.eml → sales-and-pre-sales (confianza 0.86, 
 
 La primera llamada tarda unos 45 s por la carga del modelo. Detalles en [`docs/CLASIFICAR.md`](docs/CLASIFICAR.md).
 
+## Cómo funcionaría
+
+El flujo que se propone para producción. Las cajas continuas **ya existen y están probadas** en este repositorio; las discontinuas son lo que habría que construir con los datos y sistemas reales de la empresa.
+
+```mermaid
+flowchart LR
+    A["Correo entrante"]:::todo -.-> B["Extraer asunto y cuerpo<br/>parser .eml"]
+    B --> C["Clasificador<br/>modelo local + taxonomía"]
+    C --> D{"Confianza ≥ umbral"}
+    D -- sí --> E["Bandeja o departamento<br/>destino"]:::todo
+    D -- no --> F["Revisión manual<br/>abstención"]:::todo
+    E -.-> G["Entregar en el sistema<br/>de correo o tickets"]:::todo
+    F -.-> G
+    F -.-> H["Correcciones humanas<br/>nuevos ejemplos etiquetados"]:::todo
+    H -.-> I
+    subgraph Mejora["Ajuste y medición, ya implementado"]
+        I["Conjunto etiquetado"] --> J["eval:run"]
+        J --> K["Informe: accuracy, cobertura,<br/>macro-F1, umbral recomendado"]
+    end
+    K -.->|elige el umbral y el modelo| C
+    classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
+```
+
+**Idea clave:** el modelo no decide siempre. Si no está seguro, **se abstiene** y el correo va a una persona. El umbral reparte el trabajo entre ambos: a 0,40, en el conjunto de prueba, Kev resolvió solo el 80 % de los correos con un 96 % de acierto sobre ellos, y el 20 % restante pasó a revisión.
+
+### Componentes
+
+```mermaid
+flowchart TB
+    subgraph Entrada
+        EML[".eml<br/>src/classify"]
+        LOT["Lotes JSONL<br/>src/dataset, src/gold"]
+    end
+    subgraph Núcleo
+        TAX["Taxonomía configurable<br/>config/*.json"]
+        CLS["Clasificador<br/>src/classifier<br/>prompt, validación, umbral"]
+    end
+    subgraph Proveedores["Proveedores intercambiables"]
+        SO["systemone<br/>Kev, Laya"]
+        LO["local<br/>Qwen y otros por Ollama"]
+        JEV["Jev, alojado<br/>pendiente"]:::todo
+    end
+    EVAL["Evaluación<br/>src/eval"]
+    OUT["results.jsonl e informe.md"]
+    EML --> CLS
+    LOT --> EVAL
+    EVAL --> CLS
+    TAX --> CLS
+    CLS --> SO
+    CLS --> LO
+    CLS -.-> JEV
+    EVAL --> OUT
+    classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
+```
+
+Cambiar de modelo o de proveedor es cambiar una línea de configuración: el clasificador solo depende de un contrato (`decide()`), y la taxonomía de la empresa sustituye a la de ejemplo con solo editar un JSON.
+
+### Cómo se mide sin engañarse
+
+```mermaid
+flowchart LR
+    R["Corpus público<br/>reparto reproducible"] --> AJ["Lote de ajuste<br/>etiquetas, prompt y umbral"]
+    R --> VA["Lote de validación<br/>solo se mide, nunca se ajusta"]
+    R --> FI["Prueba final<br/>reservada"]
+    AJ -->|se fija el umbral| VA
+    VA -->|si se usa para ajustar,<br/>se retira| X["Retirado de evaluación"]
+```
+
+Cada lote se abre y se registra con su propósito. Un lote usado para ajustar deja de valer como medida. Por eso las cifras de `gold-v1` (ajuste) y `gold-v2` (validación) se reportan por separado.
+
 ## Resultados
 
 Medidos con el propio runner (`eval:run`) sobre `gold-v1`: 132 correos de `ajuste-1` con una taxonomía reducida de 7 destinos. La clase mayoritaria (`technical-support`) da el 56 %.
