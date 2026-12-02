@@ -228,11 +228,14 @@
       "description": "Incorporar imágenes adjuntas a la clasificación. Jev solo acepta texto, así que para Jev las imágenes pasan por un paso previo (OCR/captioning con un modelo de visión local o alojado) que añade texto al estado; el modelo local con visión puede recibirlas directamente. Medir con el eval del Sprint 6 el delta frente a solo texto y documentar casos donde la imagen cambia la decisión.",
       "priority": 3,
       "sdd": true,
-      "status": "pending",
+      "status": "shelved",
       "spec_approved": false,
       "dependencies": [
         "S6"
-      ]
+      ],
+      "shelved_from": "pending",
+      "shelved_at": "2026-12-02",
+      "shelved_reason": "Los datasets son solo de texto y no hay correos reales con imágenes que medir; Jev tampoco está disponible"
     },
     {
       "id": "S8",
