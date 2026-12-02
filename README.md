@@ -106,7 +106,7 @@ Kev mantiene el resultado en el lote de validación. Con el umbral 0,40 resuelve
 
 **Límites, sin adornos**
 
-- Las etiquetas de `gold-v1` las propuso el agente y el dev las aprobó en principio; las de `gold-v2` las propuso el agente y **no se han revisado**. Ninguna tiene una segunda anotación independiente: no hay acuerdo entre anotadores medido.
+- Las etiquetas de `gold-v1` las propuso el agente y el dev las aprobó en principio; las de `gold-v2` también las propuso el agente y el dev las revisó y las dio por buenas, sin cambios. Ninguna tiene una segunda anotación independiente: no hay acuerdo entre anotadores medido.
 - Los conjuntos son pequeños y desbalanceados (más de la mitad es soporte técnico), sin ejemplos de varias clases, y vienen de un corpus sintético de tickets: no son correos reales ni una prueba final.
 - Con las 10 colas originales del corpus (que se solapan) todos los modelos quedaban en torno al 30 %. Eso apunta a la calidad de las etiquetas, no solo a los modelos.
 - Latencias de un portátil con CPU (Ryzen 7 4800H, 15 GiB), entre 0,7 y 8 s por correo según la carga: no son un dimensionado.

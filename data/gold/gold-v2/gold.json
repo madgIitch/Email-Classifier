@@ -1,8 +1,8 @@
 {
   "name": "gold-v2",
   "sourceBatch": "validacion-1",
-  "labelsSha256": "854202a6a69588f4151f6401c622b11eccc005c980a4a36032f1ca1ac77256ec",
+  "labelsSha256": "2cf987a941b415b9c2ebfe56ed529d3e24873802446fc5ba2fdc9ffefa1538ba",
   "total": 121,
-  "reviewed": 0,
-  "warning": "Las etiquetas las propuso un modelo y ninguna ha sido revisada por una persona; el conjunto sale de `ajuste`: sirve para ajustar y comparar, no como prueba final."
+  "reviewed": 121,
+  "warning": "Las etiquetas las propuso un modelo y una persona revisó 121 de 121; el conjunto sale de `ajuste`: sirve para ajustar y comparar, no como prueba final."
 }
