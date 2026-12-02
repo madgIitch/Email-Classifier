@@ -144,3 +144,22 @@ Las etiquetas de ajuste-1 (colas originales del corpus de tickets) se solapan y 
 - **edge_cases:** cubierta
 - **ui_states:** cubierta
 
+<!-- harness:S8 -->
+## S8 · Sprint 8 · CLI para clasificar un .eml (demo)
+
+Recorte de S8 sin datos reales: CLI mínimo que lee uno o más ficheros .eml (solo texto: asunto y cuerpo), los clasifica con el mejor candidato medido en S10 (Kev con taxonomía reducida y umbral 0,40) y muestra destino, confianza, abstención y latencia, con documentación de uso. La sustitución de taxonomía y el ajuste con correos reales de la empresa quedan fuera hasta recibir esos datos. Ya no depende de S7 (imágenes).
+
+### Scope aprobado
+
+  - `src/classify/**`
+  - `config/classify.example.json`
+  - `package.json`
+  - `tests/**`
+
+### Contexto técnico
+
+- **data_model:** cubierta
+- **external_contracts:** cubierta
+- **edge_cases:** cubierta
+- **ui_states:** cubierta
+

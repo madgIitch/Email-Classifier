@@ -169,3 +169,16 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 - **Umbral para Kev**: su confianza vive en una escala baja. A 0,40 responde el 80 % con un 96 % de acierto sobre los respondidos; a 0,50, el 61 % con un 97 %. El 0,70 de `config/eval.example.json` es demasiado alto para Kev (cobertura del 22 %) y conviene fijarlo en ~0,40 para la demo. Qwen no alcanza el 90 % con ningún umbral.
 - **Sesgos y límites**: etiquetas del agente sin revisión humana, conjunto pequeño y desbalanceado (74 de 132 son soporte técnico), sale de `ajuste` y no es prueba final. Las cifras de `product-support` y `sales-and-pre-sales` son las más frágiles: Kev se abstiene en la mayoría de ellas a umbral alto. Con estas reservas, las cifras sirven para comparar modelos y no como promesa de acierto en correos reales.
 - Siguiente paso: revisión humana de las etiquetas y, para una cifra para la empresa, un lote de validación etiquetado igual y abierto después de fijar el umbral.
+
+<!-- harness:S8 -->
+## 2026-12-02 · S8 aprobado
+
+Contexto: se aprobó el spec `S8` (Sprint 8 · CLI para clasificar un .eml (demo)).
+
+Decisiones registradas:
+
+- **auth_secrets:** cubierta
+- **rollback_compat:** cubierta
+- **tests:** cubierta
+
+Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
