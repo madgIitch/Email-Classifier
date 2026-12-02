@@ -195,7 +195,7 @@
       "description": "Runner de evaluación sobre el split fijo del Sprint 2: accuracy, macro-F1, matriz de confusión, tasa de abstención, latencia p50/p95 y coste por correo. Informe reproducible comparando modelos locales de pesos abiertos (p. ej. distintos tamaños/cuantizaciones) y registro de proveedores extensible, de modo que Jev (S4) se añada después sin cambiar el runner. Conclusiones en docs/DECISIONS.md.",
       "priority": 2,
       "sdd": true,
-      "status": "review_pending",
+      "status": "done",
       "spec_approved": true,
       "dependencies": [
         "S2",
