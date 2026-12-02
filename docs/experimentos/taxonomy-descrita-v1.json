@@ -1,0 +1,14 @@
+{
+  "destinations": [
+    { "id": "billing-and-payments", "label": "Billing and Payments: invoices, charges, payment fees, refunds and subscription billing" },
+    { "id": "customer-service", "label": "Customer Service: account requests, complaints, urgent customer concerns and general help with an existing account" },
+    { "id": "general-inquiry", "label": "General Inquiry: generic questions, feedback or information requests that fit no other team" },
+    { "id": "human-resources", "label": "Human Resources: employment, payroll, leave, hiring and internal staff matters" },
+    { "id": "it-support", "label": "IT Support: staff devices, network, logins, access rights and internal IT systems" },
+    { "id": "product-support", "label": "Product Support: how to use or configure a product, features, integrations and product defects" },
+    { "id": "returns-and-exchanges", "label": "Returns and Exchanges: returning, replacing or exchanging a purchased product and warranty claims" },
+    { "id": "sales-and-pre-sales", "label": "Sales and Pre-Sales: quotes, pricing, demos, licences and questions from prospective customers" },
+    { "id": "service-outages-and-maintenance", "label": "Service Outages and Maintenance: service downtime, incidents, planned maintenance and performance degradation" },
+    { "id": "technical-support", "label": "Technical Support: troubleshooting software errors, bugs, crashes and technical configuration problems" }
+  ]
+}

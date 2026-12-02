@@ -105,6 +105,19 @@ Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
 - Siguiente paso, en `ajuste-1` completo y no en validación: probar `--taxonomy` con etiquetas descriptivas, que es la palanca más barata, y fijar el umbral antes de abrir un lote de validación.
 - La latencia es de este portátil en CPU y no un dimensionado.
 
+**2026-12-02 · Ajuste de etiquetas sobre `ajuste-1`** — Kev, 96 correos de `ajuste-1` (misma submuestra, `--limit 100`), bandejas con el nombre solo frente a bandejas con una descripción (`docs/experimentos/taxonomy-descrita-v1.json`).
+
+| | Accuracy | Macro-F1 | ECE | p50 | Tokens de entrada |
+|---|--:|--:|--:|--:|--:|
+| Solo nombre | 31 % | 0,18 | 0,10 | 5,9 s | 210 |
+| Con descripción | 31 % | 0,23 | 0,12 | 11,9 s | 342 |
+| Siempre `technical-support` (clase mayoritaria) | 28 % | — | — | — | — |
+
+- Las descripciones no mejoran la accuracy, mejoran algo el macro-F1 y duplican la latencia (prompt más largo). No compensan: se descarta esta versión.
+- Con ninguna de las dos hay un umbral que cumpla el 90 % de accuracy sobre respondidos; el informe recomienda «ninguno». A 0,40 Kev responde el 35–43 % de los correos con un 32–41 % de acierto.
+- Los tres modelos probados (Qwen 3B con ambas confianzas y Kev) quedan en torno al 30 %, cerca de la clase mayoritaria. Eso apunta a que **las etiquetas del dataset aportan poca señal**, más que a un fallo de los modelos: en `ajuste-1` hay asuntos de seguridad médica en facturación o de análisis de inversiones en RRHH, y las colas `customer-service`, `product-support` y `technical-support` se solapan. Es un indicio, no una prueba: no se auditaron las etiquetas una a una.
+- Consecuencia para el prototipo: las cifras de acierto con este dataset no sirven para juzgar a los modelos ni como promesa para la empresa. Para la demo hace falta un conjunto con etiquetas fiables, por ejemplo el generador sintético que S2 deja como alternativa o un lote pequeño etiquetado a mano. No se abrió ningún lote de validación.
+
 <!-- harness:S9 -->
 ## 2026-12-01 · S9 aprobado
 
