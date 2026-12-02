@@ -182,3 +182,5 @@ Decisiones registradas:
 - **tests:** cubierta
 
 Consecuencia: futuras features deben respetar este contrato salvo nuevo ADR.
+
+**2026-12-02 · Humo del CLI `classify` (S8)** — Kev (`kev:4b-q4_K_M`, taxonomía reducida, umbral 0,40) sobre los cuatro `.eml` sintéticos de `docs/ejemplos-eml/`: los cuatro al destino esperado (soporte técnico 0,86, facturación 0,84, RRHH 0,86, ventas 0,86 con un PDF adjunto ignorado y avisado). Primera llamada 47 s (carga en frío del modelo), el resto de 0,6 a 10 s. Comprobados `--json`, stdin (`--eml -`) y el código de salida 2 con un fichero inexistente sin detener el resto. Son cuatro correos escritos para la demo y no una medida de acierto. S8 queda recortado a este CLI; la sustitución de taxonomía y el ajuste con correos reales de la empresa siguen pendientes de recibir esos datos, y S7 (imágenes) sigue `pending`.

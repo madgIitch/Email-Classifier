@@ -16,7 +16,8 @@
     "eval:run": "node src/eval/cli.ts run",
     "eval:report": "node src/eval/cli.ts report",
     "gold:sample": "node src/gold/cli.ts sample",
-    "gold:build": "node src/gold/cli.ts build"
+    "gold:build": "node src/gold/cli.ts build",
+    "classify": "node src/classify/cli.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

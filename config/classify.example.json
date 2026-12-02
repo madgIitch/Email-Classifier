@@ -1,0 +1,8 @@
+{
+  "provider": {
+    "kind": "systemone",
+    "config": { "model": "kev:4b-q4_K_M", "quantization": "Q4_K_M" }
+  },
+  "taxonomy": "config/taxonomy.gold.json",
+  "threshold": 0.4
+}

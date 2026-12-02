@@ -1,0 +1,5 @@
+From: ops@example.com
+Subject: Caída del servicio desde las 9:00
+Content-Type: text/plain; charset=utf-8
+
+Desde esta mañana nuestra plataforma devuelve error 503 y los usuarios no pueden iniciar sesión. Hemos reiniciado los servidores sin éxito.

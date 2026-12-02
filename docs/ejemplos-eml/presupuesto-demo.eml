@@ -1,0 +1,15 @@
+From: prospecto@example.com
+Subject: Precios y demo para 200 usuarios
+Content-Type: multipart/mixed; boundary="B1"
+
+--B1
+Content-Type: text/plain; charset=utf-8
+
+Buenas, somos una empresa de 200 empleados y nos gustaría recibir un presupuesto y concertar una demo de vuestro producto.
+--B1
+Content-Type: application/pdf
+Content-Disposition: attachment; filename=requisitos.pdf
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQK
+--B1--
