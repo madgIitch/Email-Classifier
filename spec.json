@@ -273,7 +273,7 @@
       "description": "Las etiquetas de ajuste-1 (colas originales del corpus de tickets) se solapan y dan ~30 % con cualquier modelo, cerca de la clase mayoritaria (ver docs/DECISIONS.md, 2026-12-02). Crear un conjunto pequeño (~150 correos de ajuste-1) con una taxonomía reducida y etiquetas revisadas por una persona, utilizable por eval:run sin modificar S6, para medir los modelos con etiquetas fiables.",
       "priority": 1,
       "sdd": true,
-      "status": "review_pending",
+      "status": "done",
       "spec_approved": true,
       "dependencies": [
         "S2",
