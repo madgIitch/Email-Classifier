@@ -4,5 +4,11 @@
     "date": "2026-11-30T23:32:19.465Z",
     "purpose": "Primer ajuste",
     "retiredFromEvaluation": false
+  },
+  {
+    "batch": "validacion-1",
+    "date": "2026-12-02T01:55:59.939Z",
+    "purpose": "Medir gold con umbral 0,40 fijado en ajuste-1",
+    "retiredFromEvaluation": false
   }
 ]

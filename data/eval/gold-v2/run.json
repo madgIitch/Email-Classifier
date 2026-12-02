@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "fingerprint": "gold-v2",
+  "batch": "gold-v2",
+  "purpose": "Validación: 150 correos de validacion-1 etiquetados con las reglas de gold-v1",
+  "taxonomy": {
+    "sha256": "d3a159dcb325d306dd2e52c1e8c7258439ca04bf099eaa806bbbf3e4a4dd741c",
+    "ids": [
+      "billing-and-payments",
+      "general-inquiry",
+      "human-resources",
+      "product-support",
+      "returns-and-exchanges",
+      "sales-and-pre-sales",
+      "technical-support"
+    ],
+    "custom": false
+  },
+  "limit": null,
+  "sampleSize": 121,
+  "createdAt": "2026-12-02T01:56:38.187Z",
+  "hardware": {
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "cores": 16,
+    "memoryGiB": 15,
+    "platform": "linux"
+  },
+  "candidates": [
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "model": "kev:4b-q4_K_M",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      }
+    },
+    {
+      "id": "qwen2.5-3b-declarada",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      }
+    },
+    {
+      "id": "qwen2.5-3b-logprobs",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      }
+    }
+  ]
+}

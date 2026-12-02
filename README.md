@@ -46,7 +46,7 @@ flowchart LR
     classDef todo stroke-dasharray: 5 5,fill:#f6f6f6,color:#555;
 ```
 
-**Idea clave:** el modelo no decide siempre. Si no está seguro, **se abstiene** y el correo va a una persona. El umbral reparte el trabajo entre ambos: a 0,40, en el conjunto de prueba, Kev resolvió solo el 80 % de los correos con un 96 % de acierto sobre ellos, y el 20 % restante pasó a revisión.
+**Idea clave:** el modelo no decide siempre. Si no está seguro, **se abstiene** y el correo va a una persona. El umbral reparte el trabajo entre ambos: a 0,40, en el lote de validación, Kev resolvió solo el 81 % de los correos con un 95 % de acierto sobre ellos, y el 19 % restante pasó a revisión.
 
 ### Componentes
 
@@ -95,22 +95,21 @@ Cada lote se abre y se registra con su propósito. Un lote usado para ajustar de
 
 ## Resultados
 
-Medidos con el propio runner (`eval:run`) sobre `gold-v1`: 132 correos de `ajuste-1` con una taxonomía reducida de 7 destinos. La clase mayoritaria (`technical-support`) da el 56 %.
+Medidos con el propio runner (`eval:run`) sobre dos lotes distintos del mismo corpus, con una taxonomía reducida de 7 destinos. `gold-v1` (132 correos, de `ajuste-1`) sirvió para elegir el umbral; `gold-v2` (121 correos, de `validacion-1`) es un lote **que no se usó para ajustar nada** y se midió con el umbral ya fijado en 0,40. La clase mayoritaria da el 56 % en `gold-v1` y el 64,5 % en `gold-v2`.
 
-| Candidato | Accuracy | Cobertura | Acc. sobre respondidos | p50 (CPU) |
-|---|--:|--:|--:|--:|
-| **Kev 4B Q4** | **88,6 %** | 97,7 % | 90,7 % | 5,4 s |
-| Qwen 2.5 3B (confianza declarada) | 44,7 % | 64,4 % | 69,4 % | 8,1 s |
-| Qwen 2.5 3B (logprobs) | 44,7 % | 64,4 % | 69,4 % | 7,5 s |
+| Candidato | Accuracy a umbral 0 (v1 / v2) | A umbral 0,40: cobertura | A 0,40: acierto sobre lo que responde (v1 / v2) |
+|---|--:|--:|--:|
+| **Kev 4B Q4** | **88,6 % / 86,0 %** | 80 % / 81 % | **96 % / 94,9 %** |
+| Qwen 2.5 3B | 44,7 % / 50,4 % | 64 % / 63 % | 69 % / 80 % |
 
-Con umbral 0,40 Kev responde el 80 % de los correos con un 96 % de acierto sobre los respondidos.
+Kev mantiene el resultado en el lote de validación. Con el umbral 0,40 resuelve solo cuatro de cada cinco correos con un 95 % de acierto y deriva el resto a una persona. Qwen 3B queda por debajo de la clase mayoritaria. Detalle, matrices y latencias en [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
 **Límites, sin adornos**
 
-- Las etiquetas las propuso el agente y el dev las revisó y aprobó en principio (`reviewed: true`), sin una segunda anotación independiente: no se ha medido el acuerdo entre anotadores.
-- El conjunto es pequeño y desbalanceado (74 de 132 son soporte técnico) y sale de `ajuste`: no es una prueba final.
+- Las etiquetas de `gold-v1` las propuso el agente y el dev las aprobó en principio; las de `gold-v2` las propuso el agente y **no se han revisado**. Ninguna tiene una segunda anotación independiente: no hay acuerdo entre anotadores medido.
+- Los conjuntos son pequeños y desbalanceados (más de la mitad es soporte técnico), sin ejemplos de varias clases, y vienen de un corpus sintético de tickets: no son correos reales ni una prueba final.
 - Con las 10 colas originales del corpus (que se solapan) todos los modelos quedaban en torno al 30 %. Eso apunta a la calidad de las etiquetas, no solo a los modelos.
-- Latencias medidas en un portátil con CPU (Ryzen 7 4800H, 15 GiB), no un dimensionado.
+- Latencias de un portátil con CPU (Ryzen 7 4800H, 15 GiB), entre 0,7 y 8 s por correo según la carga: no son un dimensionado.
 
 Conclusiones y trazabilidad completas en [`docs/DECISIONS.md`](docs/DECISIONS.md).
 

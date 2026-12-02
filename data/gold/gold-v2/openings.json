@@ -1,0 +1,8 @@
+[
+  {
+    "batch": "gold-v2",
+    "date": "2026-12-02T02:10:00.000Z",
+    "purpose": "Validación: 150 correos de validacion-1 etiquetados con las reglas de gold-v1",
+    "retiredFromEvaluation": false
+  }
+]
