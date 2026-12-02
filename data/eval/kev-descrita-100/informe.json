@@ -1,0 +1,459 @@
+{
+  "generatedAt": "2026-12-02T00:27:42.399Z",
+  "run": {
+    "schema": 1,
+    "fingerprint": "9d858efe1a53b93ec56cc37ff891f6e3376cc72a3cc3db978f09cbef07c6ba94",
+    "batch": "ajuste-1",
+    "purpose": "Primer ajuste",
+    "taxonomy": {
+      "sha256": "34b101619da488a7914f670b1fe232076cc85109e3461ec372394dc4a006f4c1",
+      "ids": [
+        "billing-and-payments",
+        "customer-service",
+        "general-inquiry",
+        "human-resources",
+        "it-support",
+        "product-support",
+        "returns-and-exchanges",
+        "sales-and-pre-sales",
+        "service-outages-and-maintenance",
+        "technical-support"
+      ],
+      "custom": true
+    },
+    "limit": 100,
+    "sampleSize": 96,
+    "createdAt": "2026-12-02T00:02:59.486Z",
+    "hardware": {
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "cores": 16,
+      "memoryGiB": 15,
+      "platform": "linux"
+    },
+    "candidates": [
+      {
+        "id": "kev-4b-q4",
+        "kind": "systemone",
+        "model": "kev:4b-q4_K_M",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      }
+    ]
+  },
+  "options": {
+    "threshold": 0.7,
+    "fixedThreshold": false,
+    "targetAccuracy": 0.9,
+    "minCoverage": 0.1
+  },
+  "candidates": [
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "model": "kev:4b-q4_K_M",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 96,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.9895833333333334,
+      "metrics": {
+        "threshold": 0.7,
+        "total": 96,
+        "answered": 1,
+        "correct": 1,
+        "coverage": 0.010416666666666666,
+        "accuracy": 0.010416666666666666,
+        "accuracyAnswered": 1,
+        "macroF1": 0.01666666666666667,
+        "classesWithoutExamples": []
+      },
+      "byLanguage": {
+        "de": {
+          "n": 41,
+          "accuracy": 0,
+          "coverage": 0
+        },
+        "en": {
+          "n": 55,
+          "accuracy": 0.01818181818181818,
+          "coverage": 0.01818181818181818
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 1,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 10
+        },
+        "customer-service": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 13
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 4
+        },
+        "it-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 13
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 14
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 6
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 4
+        },
+        "service-outages-and-maintenance": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 3
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 27
+        }
+      },
+      "calibration": {
+        "n": 94,
+        "ece": 0.1240279322651609,
+        "brier": 0.23886049911019153
+      },
+      "resources": {
+        "latencyP50Ms": 11890,
+        "latencyP95Ms": 15486,
+        "meanInputTokens": 341.625,
+        "meanOutputTokens": 0,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 96,
+          "answered": 94,
+          "correct": 30,
+          "coverage": 0.9791666666666666,
+          "accuracy": 0.3125,
+          "accuracyAnswered": 0.3191489361702128,
+          "macroF1": 0.22814108729045618,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.05,
+          "total": 96,
+          "answered": 94,
+          "correct": 30,
+          "coverage": 0.9791666666666666,
+          "accuracy": 0.3125,
+          "accuracyAnswered": 0.3191489361702128,
+          "macroF1": 0.22814108729045618,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.1,
+          "total": 96,
+          "answered": 94,
+          "correct": 30,
+          "coverage": 0.9791666666666666,
+          "accuracy": 0.3125,
+          "accuracyAnswered": 0.3191489361702128,
+          "macroF1": 0.22814108729045618,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.15,
+          "total": 96,
+          "answered": 94,
+          "correct": 30,
+          "coverage": 0.9791666666666666,
+          "accuracy": 0.3125,
+          "accuracyAnswered": 0.3191489361702128,
+          "macroF1": 0.22814108729045618,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.2,
+          "total": 96,
+          "answered": 94,
+          "correct": 30,
+          "coverage": 0.9791666666666666,
+          "accuracy": 0.3125,
+          "accuracyAnswered": 0.3191489361702128,
+          "macroF1": 0.22814108729045618,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.25,
+          "total": 96,
+          "answered": 90,
+          "correct": 29,
+          "coverage": 0.9375,
+          "accuracy": 0.3020833333333333,
+          "accuracyAnswered": 0.32222222222222224,
+          "macroF1": 0.22312111801242235,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.3,
+          "total": 96,
+          "answered": 73,
+          "correct": 23,
+          "coverage": 0.7604166666666666,
+          "accuracy": 0.23958333333333334,
+          "accuracyAnswered": 0.3150684931506849,
+          "macroF1": 0.18638792102206736,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.35,
+          "total": 96,
+          "answered": 61,
+          "correct": 19,
+          "coverage": 0.6354166666666666,
+          "accuracy": 0.19791666666666666,
+          "accuracyAnswered": 0.3114754098360656,
+          "macroF1": 0.15913165913165914,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.4,
+          "total": 96,
+          "answered": 41,
+          "correct": 13,
+          "coverage": 0.4270833333333333,
+          "accuracy": 0.13541666666666666,
+          "accuracyAnswered": 0.3170731707317073,
+          "macroF1": 0.1370903361344538,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.45,
+          "total": 96,
+          "answered": 30,
+          "correct": 10,
+          "coverage": 0.3125,
+          "accuracy": 0.10416666666666667,
+          "accuracyAnswered": 0.3333333333333333,
+          "macroF1": 0.11634920634920635,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.5,
+          "total": 96,
+          "answered": 21,
+          "correct": 7,
+          "coverage": 0.21875,
+          "accuracy": 0.07291666666666667,
+          "accuracyAnswered": 0.3333333333333333,
+          "macroF1": 0.07044334975369457,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.55,
+          "total": 96,
+          "answered": 14,
+          "correct": 4,
+          "coverage": 0.14583333333333334,
+          "accuracy": 0.041666666666666664,
+          "accuracyAnswered": 0.2857142857142857,
+          "macroF1": 0.0515527950310559,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.6,
+          "total": 96,
+          "answered": 10,
+          "correct": 4,
+          "coverage": 0.10416666666666667,
+          "accuracy": 0.041666666666666664,
+          "accuracyAnswered": 0.4,
+          "macroF1": 0.05338345864661653,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.65,
+          "total": 96,
+          "answered": 4,
+          "correct": 2,
+          "coverage": 0.041666666666666664,
+          "accuracy": 0.020833333333333332,
+          "accuracyAnswered": 0.5,
+          "macroF1": 0.03076923076923077,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.7,
+          "total": 96,
+          "answered": 1,
+          "correct": 1,
+          "coverage": 0.010416666666666666,
+          "accuracy": 0.010416666666666666,
+          "accuracyAnswered": 1,
+          "macroF1": 0.01666666666666667,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.75,
+          "total": 96,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.8,
+          "total": 96,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.85,
+          "total": 96,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.9,
+          "total": 96,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": []
+        },
+        {
+          "threshold": 0.95,
+          "total": 96,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": []
+        }
+      ],
+      "recommendedThreshold": null
+    }
+  ]
+}

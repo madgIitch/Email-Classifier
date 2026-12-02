@@ -1,0 +1,1541 @@
+{
+  "generatedAt": "2026-12-01T23:50:05.583Z",
+  "run": {
+    "schema": 1,
+    "fingerprint": "9d858efe1a53b93ec56cc37ff891f6e3376cc72a3cc3db978f09cbef07c6ba94",
+    "batch": "ajuste-1",
+    "purpose": "Primer ajuste",
+    "taxonomy": {
+      "sha256": "4c1851d90106131333847a007fdcfdcd4532c3119171e4f7e32268dae212a832",
+      "ids": [
+        "billing-and-payments",
+        "customer-service",
+        "general-inquiry",
+        "human-resources",
+        "it-support",
+        "product-support",
+        "returns-and-exchanges",
+        "sales-and-pre-sales",
+        "service-outages-and-maintenance",
+        "technical-support"
+      ],
+      "custom": false
+    },
+    "limit": 20,
+    "sampleSize": 20,
+    "createdAt": "2026-12-01T23:42:17.328Z",
+    "hardware": {
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "cores": 16,
+      "memoryGiB": 15,
+      "platform": "linux"
+    },
+    "candidates": [
+      {
+        "id": "qwen2.5-3b-declarada",
+        "kind": "local",
+        "model": "qwen2.5:3b-instruct",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      },
+      {
+        "id": "qwen2.5-3b-logprobs",
+        "kind": "local",
+        "model": "qwen2.5:3b-instruct",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      },
+      {
+        "id": "kev-4b-q4",
+        "kind": "systemone",
+        "model": "kev:4b-q4_K_M",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      }
+    ]
+  },
+  "options": {
+    "threshold": 0.7,
+    "fixedThreshold": false,
+    "targetAccuracy": 0.9,
+    "minCoverage": 0.1
+  },
+  "candidates": [
+    {
+      "id": "qwen2.5-3b-declarada",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 20,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.2,
+      "metrics": {
+        "threshold": 0.7,
+        "total": 20,
+        "answered": 16,
+        "correct": 6,
+        "coverage": 0.8,
+        "accuracy": 0.3,
+        "accuracyAnswered": 0.375,
+        "macroF1": 0.29792429792429787,
+        "classesWithoutExamples": [
+          "billing-and-payments",
+          "general-inquiry",
+          "human-resources"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 9,
+          "accuracy": 0.4444444444444444,
+          "coverage": 0.8888888888888888
+        },
+        "en": {
+          "n": 11,
+          "accuracy": 0.18181818181818182,
+          "coverage": 0.7272727272727273
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "customer-service": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 1,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "it-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 1,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 2,
+          "abstención": 1
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 2,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 3,
+          "abstención": 0
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 1,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "service-outages-and-maintenance": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 1,
+          "technical-support": 1,
+          "abstención": 0
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 2,
+          "abstención": 2
+        }
+      },
+      "calibration": {
+        "n": 16,
+        "ece": 0.609375,
+        "brier": 0.6132812500000001
+      },
+      "resources": {
+        "latencyP50Ms": 7561,
+        "latencyP95Ms": 12337,
+        "meanInputTokens": 285.5,
+        "meanOutputTokens": 77.3,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        }
+      ],
+      "recommendedThreshold": null
+    },
+    {
+      "id": "qwen2.5-3b-logprobs",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 20,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.3,
+      "metrics": {
+        "threshold": 0.7,
+        "total": 20,
+        "answered": 14,
+        "correct": 5,
+        "coverage": 0.7,
+        "accuracy": 0.25,
+        "accuracyAnswered": 0.35714285714285715,
+        "macroF1": 0.27524856096284667,
+        "classesWithoutExamples": [
+          "billing-and-payments",
+          "general-inquiry",
+          "human-resources"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 9,
+          "accuracy": 0.4444444444444444,
+          "coverage": 0.7777777777777778
+        },
+        "en": {
+          "n": 11,
+          "accuracy": 0.09090909090909091,
+          "coverage": 0.6363636363636364
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "customer-service": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 1,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "it-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 1,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 2,
+          "abstención": 1
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 1,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 3,
+          "abstención": 1
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "service-outages-and-maintenance": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 1,
+          "technical-support": 1,
+          "abstención": 0
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 2,
+          "abstención": 2
+        }
+      },
+      "calibration": {
+        "n": 16,
+        "ece": 0.48505767805985267,
+        "brier": 0.4731439360983509
+      },
+      "resources": {
+        "latencyP50Ms": 7621,
+        "latencyP95Ms": 11229,
+        "meanInputTokens": 285.5,
+        "meanOutputTokens": 80,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 20,
+          "answered": 16,
+          "correct": 6,
+          "coverage": 0.8,
+          "accuracy": 0.3,
+          "accuracyAnswered": 0.375,
+          "macroF1": 0.29792429792429787,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.27524856096284667,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.27524856096284667,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.27524856096284667,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.27524856096284667,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.27524856096284667,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 20,
+          "answered": 12,
+          "correct": 5,
+          "coverage": 0.6,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.4166666666666667,
+          "macroF1": 0.28324056895485467,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 20,
+          "answered": 11,
+          "correct": 5,
+          "coverage": 0.55,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.45454545454545453,
+          "macroF1": 0.29004329004329005,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 20,
+          "answered": 9,
+          "correct": 5,
+          "coverage": 0.45,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.5555555555555556,
+          "macroF1": 0.30158730158730157,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 20,
+          "answered": 6,
+          "correct": 3,
+          "coverage": 0.3,
+          "accuracy": 0.15,
+          "accuracyAnswered": 0.5,
+          "macroF1": 0.2261904761904762,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        }
+      ],
+      "recommendedThreshold": null
+    },
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "model": "kev:4b-q4_K_M",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 20,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 1,
+      "metrics": {
+        "threshold": 0.7,
+        "total": 20,
+        "answered": 0,
+        "correct": 0,
+        "coverage": 0,
+        "accuracy": 0,
+        "accuracyAnswered": null,
+        "macroF1": 0,
+        "classesWithoutExamples": [
+          "billing-and-payments",
+          "general-inquiry",
+          "human-resources"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 9,
+          "accuracy": 0,
+          "coverage": 0
+        },
+        "en": {
+          "n": 11,
+          "accuracy": 0,
+          "coverage": 0
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "customer-service": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 2
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "it-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 4
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 5
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "service-outages-and-maintenance": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 2
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "customer-service": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "it-support": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "service-outages-and-maintenance": 0,
+          "technical-support": 0,
+          "abstención": 5
+        }
+      },
+      "calibration": {
+        "n": 19,
+        "ece": 0.17028652384680257,
+        "brier": 0.19986485869918527
+      },
+      "resources": {
+        "latencyP50Ms": 5891,
+        "latencyP95Ms": 10348,
+        "meanInputTokens": 204.9,
+        "meanOutputTokens": 0,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 20,
+          "answered": 19,
+          "correct": 5,
+          "coverage": 0.95,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2631578947368421,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 20,
+          "answered": 19,
+          "correct": 5,
+          "coverage": 0.95,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2631578947368421,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 20,
+          "answered": 19,
+          "correct": 5,
+          "coverage": 0.95,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2631578947368421,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 20,
+          "answered": 19,
+          "correct": 5,
+          "coverage": 0.95,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2631578947368421,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 20,
+          "answered": 18,
+          "correct": 5,
+          "coverage": 0.9,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2777777777777778,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 20,
+          "answered": 18,
+          "correct": 5,
+          "coverage": 0.9,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.2777777777777778,
+          "macroF1": 0.3095238095238095,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 20,
+          "answered": 14,
+          "correct": 5,
+          "coverage": 0.7,
+          "accuracy": 0.25,
+          "accuracyAnswered": 0.35714285714285715,
+          "macroF1": 0.3238095238095238,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 20,
+          "answered": 11,
+          "correct": 4,
+          "coverage": 0.55,
+          "accuracy": 0.2,
+          "accuracyAnswered": 0.36363636363636365,
+          "macroF1": 0.30158730158730157,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 20,
+          "answered": 7,
+          "correct": 2,
+          "coverage": 0.35,
+          "accuracy": 0.1,
+          "accuracyAnswered": 0.2857142857142857,
+          "macroF1": 0.23809523809523808,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 20,
+          "answered": 7,
+          "correct": 2,
+          "coverage": 0.35,
+          "accuracy": 0.1,
+          "accuracyAnswered": 0.2857142857142857,
+          "macroF1": 0.23809523809523808,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 20,
+          "answered": 2,
+          "correct": 1,
+          "coverage": 0.1,
+          "accuracy": 0.05,
+          "accuracyAnswered": 0.5,
+          "macroF1": 0.14285714285714285,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 20,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "billing-and-payments",
+            "general-inquiry",
+            "human-resources"
+          ]
+        }
+      ],
+      "recommendedThreshold": null
+    }
+  ]
+}

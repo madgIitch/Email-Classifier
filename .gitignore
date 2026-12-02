@@ -1,5 +1,10 @@
 .harness/harness-state.json
 .harness/interviews/
 
-/data/
+/data/*
+# Derivados pequeños (lotes de Tobi Bueck CC BY-NC, conjunto de oro y resultados) versionados en repo privado.
+# Los originales (data/raw) se re-descargan con dataset:download y los modelos (data/models) no caben en GitHub.
+!/data/prepared/
+!/data/gold/
+!/data/eval/
 /node_modules/

@@ -1,0 +1,44 @@
+{
+  "destinations": [
+    {
+      "id": "billing-and-payments",
+      "label": "Billing and Payments"
+    },
+    {
+      "id": "customer-service",
+      "label": "Customer Service"
+    },
+    {
+      "id": "general-inquiry",
+      "label": "General Inquiry"
+    },
+    {
+      "id": "human-resources",
+      "label": "Human Resources"
+    },
+    {
+      "id": "it-support",
+      "label": "IT Support"
+    },
+    {
+      "id": "product-support",
+      "label": "Product Support"
+    },
+    {
+      "id": "returns-and-exchanges",
+      "label": "Returns and Exchanges"
+    },
+    {
+      "id": "sales-and-pre-sales",
+      "label": "Sales and Pre-Sales"
+    },
+    {
+      "id": "service-outages-and-maintenance",
+      "label": "Service Outages and Maintenance"
+    },
+    {
+      "id": "technical-support",
+      "label": "Technical Support"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "gold-v1",
+  "sourceBatch": "ajuste-1",
+  "labelsSha256": "e637bdff9999548a0d3c73ceb5c257491726b4fc55b37d30ed28634e35236705",
+  "total": 132,
+  "reviewed": 0,
+  "warning": "Las etiquetas las propuso un modelo y las revisó una persona, y el conjunto sale de `ajuste`: sirve para ajustar y comparar, no como prueba final."
+}

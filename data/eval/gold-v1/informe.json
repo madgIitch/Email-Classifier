@@ -1,0 +1,1229 @@
+{
+  "generatedAt": "2026-12-02T01:38:50.648Z",
+  "run": {
+    "schema": 1,
+    "fingerprint": "gold-v1",
+    "batch": "gold-v1",
+    "purpose": "Conjunto de oro: 150 correos de ajuste-1 con taxonomía reducida",
+    "taxonomy": {
+      "sha256": "d3a159dcb325d306dd2e52c1e8c7258439ca04bf099eaa806bbbf3e4a4dd741c",
+      "ids": [
+        "billing-and-payments",
+        "general-inquiry",
+        "human-resources",
+        "product-support",
+        "returns-and-exchanges",
+        "sales-and-pre-sales",
+        "technical-support"
+      ],
+      "custom": false
+    },
+    "limit": null,
+    "sampleSize": 132,
+    "createdAt": "2026-12-02T00:38:48.891Z",
+    "hardware": {
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "cores": 16,
+      "memoryGiB": 15,
+      "platform": "linux"
+    },
+    "candidates": [
+      {
+        "id": "qwen2.5-3b-declarada",
+        "kind": "local",
+        "model": "qwen2.5:3b-instruct",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      },
+      {
+        "id": "qwen2.5-3b-logprobs",
+        "kind": "local",
+        "model": "qwen2.5:3b-instruct",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      },
+      {
+        "id": "kev-4b-q4",
+        "kind": "systemone",
+        "model": "kev:4b-q4_K_M",
+        "quantization": "Q4_K_M",
+        "price": {
+          "inputPerMillion": 0,
+          "outputPerMillion": 0
+        }
+      }
+    ]
+  },
+  "options": {
+    "threshold": 0.4,
+    "fixedThreshold": true,
+    "targetAccuracy": 0.9,
+    "minCoverage": 0.1
+  },
+  "candidates": [
+    {
+      "id": "qwen2.5-3b-declarada",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 132,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.3560606060606061,
+      "metrics": {
+        "threshold": 0.4,
+        "total": 132,
+        "answered": 85,
+        "correct": 59,
+        "coverage": 0.6439393939393939,
+        "accuracy": 0.44696969696969696,
+        "accuracyAnswered": 0.6941176470588235,
+        "macroF1": 0.4596232891687437,
+        "classesWithoutExamples": [
+          "returns-and-exchanges"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 59,
+          "accuracy": 0.5084745762711864,
+          "coverage": 0.7796610169491526
+        },
+        "en": {
+          "n": 73,
+          "accuracy": 0.3972602739726027,
+          "coverage": 0.5342465753424658
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 4,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 3,
+          "technical-support": 3,
+          "abstención": 4
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 2,
+          "abstención": 0
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 1,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 17,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 6,
+          "abstención": 4
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 12,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 36,
+          "abstención": 38
+        }
+      },
+      "calibration": {
+        "n": 85,
+        "ece": 0.29929411764705893,
+        "brier": 0.2988964705882353
+      },
+      "resources": {
+        "latencyP50Ms": 8076,
+        "latencyP95Ms": 11804,
+        "meanInputTokens": 342.06060606060606,
+        "meanOutputTokens": 83.93181818181819,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen2.5-3b-logprobs",
+      "kind": "local",
+      "model": "qwen2.5:3b-instruct",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 132,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.3560606060606061,
+      "metrics": {
+        "threshold": 0.4,
+        "total": 132,
+        "answered": 85,
+        "correct": 59,
+        "coverage": 0.6439393939393939,
+        "accuracy": 0.44696969696969696,
+        "accuracyAnswered": 0.6941176470588235,
+        "macroF1": 0.4596232891687437,
+        "classesWithoutExamples": [
+          "returns-and-exchanges"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 59,
+          "accuracy": 0.5084745762711864,
+          "coverage": 0.7796610169491526
+        },
+        "en": {
+          "n": 73,
+          "accuracy": 0.3972602739726027,
+          "coverage": 0.5342465753424658
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 4,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 3,
+          "technical-support": 3,
+          "abstención": 4
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 2,
+          "abstención": 0
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 1,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 17,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 6,
+          "abstención": 4
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 12,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "technical-support": 0,
+          "abstención": 1
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 36,
+          "abstención": 38
+        }
+      },
+      "calibration": {
+        "n": 85,
+        "ece": 0.2380425571286378,
+        "brier": 0.23804871420221566
+      },
+      "resources": {
+        "latencyP50Ms": 7484,
+        "latencyP95Ms": 11036,
+        "meanInputTokens": 342.06060606060606,
+        "meanOutputTokens": 83.8030303030303,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 132,
+          "answered": 85,
+          "correct": 59,
+          "coverage": 0.6439393939393939,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.6941176470588235,
+          "macroF1": 0.4596232891687437,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 132,
+          "answered": 84,
+          "correct": 59,
+          "coverage": 0.6363636363636364,
+          "accuracy": 0.44696969696969696,
+          "accuracyAnswered": 0.7023809523809523,
+          "macroF1": 0.46044973544973544,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 132,
+          "answered": 80,
+          "correct": 57,
+          "coverage": 0.6060606060606061,
+          "accuracy": 0.4318181818181818,
+          "accuracyAnswered": 0.7125,
+          "macroF1": 0.4579274057631439,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 132,
+          "answered": 78,
+          "correct": 55,
+          "coverage": 0.5909090909090909,
+          "accuracy": 0.4166666666666667,
+          "accuracyAnswered": 0.7051282051282052,
+          "macroF1": 0.43820177643707064,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 132,
+          "answered": 77,
+          "correct": 54,
+          "coverage": 0.5833333333333334,
+          "accuracy": 0.4090909090909091,
+          "accuracyAnswered": 0.7012987012987013,
+          "macroF1": 0.4335511982570806,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 132,
+          "answered": 74,
+          "correct": 52,
+          "coverage": 0.5606060606060606,
+          "accuracy": 0.3939393939393939,
+          "accuracyAnswered": 0.7027027027027027,
+          "macroF1": 0.42848928648672274,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 132,
+          "answered": 71,
+          "correct": 51,
+          "coverage": 0.5378787878787878,
+          "accuracy": 0.38636363636363635,
+          "accuracyAnswered": 0.7183098591549296,
+          "macroF1": 0.4139957264957265,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 132,
+          "answered": 66,
+          "correct": 50,
+          "coverage": 0.5,
+          "accuracy": 0.3787878787878788,
+          "accuracyAnswered": 0.7575757575757576,
+          "macroF1": 0.41754597847275193,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 132,
+          "answered": 58,
+          "correct": 49,
+          "coverage": 0.4393939393939394,
+          "accuracy": 0.3712121212121212,
+          "accuracyAnswered": 0.8448275862068966,
+          "macroF1": 0.4222783708077826,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 132,
+          "answered": 47,
+          "correct": 41,
+          "coverage": 0.3560606060606061,
+          "accuracy": 0.3106060606060606,
+          "accuracyAnswered": 0.8723404255319149,
+          "macroF1": 0.38916122004357295,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "model": "kev:4b-q4_K_M",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      },
+      "rows": 132,
+      "errors": 0,
+      "errorRate": 0,
+      "abstentionRate": 0.19696969696969696,
+      "metrics": {
+        "threshold": 0.4,
+        "total": 132,
+        "answered": 106,
+        "correct": 102,
+        "coverage": 0.803030303030303,
+        "accuracy": 0.7727272727272727,
+        "accuracyAnswered": 0.9622641509433962,
+        "macroF1": 0.6481481481481481,
+        "classesWithoutExamples": [
+          "returns-and-exchanges"
+        ]
+      },
+      "byLanguage": {
+        "de": {
+          "n": 59,
+          "accuracy": 0.7457627118644068,
+          "coverage": 0.7966101694915254
+        },
+        "en": {
+          "n": 73,
+          "accuracy": 0.7945205479452054,
+          "coverage": 0.8082191780821918
+        }
+      },
+      "confusion": {
+        "billing-and-payments": {
+          "billing-and-payments": 10,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 1,
+          "technical-support": 0,
+          "abstención": 3
+        },
+        "general-inquiry": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 2
+        },
+        "human-resources": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 1,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "product-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 18,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 9
+        },
+        "returns-and-exchanges": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 0,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 0,
+          "abstención": 0
+        },
+        "sales-and-pre-sales": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 1,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 3,
+          "technical-support": 0,
+          "abstención": 10
+        },
+        "technical-support": {
+          "billing-and-payments": 0,
+          "general-inquiry": 0,
+          "human-resources": 0,
+          "product-support": 2,
+          "returns-and-exchanges": 0,
+          "sales-and-pre-sales": 0,
+          "technical-support": 70,
+          "abstención": 2
+        }
+      },
+      "calibration": {
+        "n": 129,
+        "ece": 0.3429552002562836,
+        "brier": 0.19665348314245246
+      },
+      "resources": {
+        "latencyP50Ms": 5408,
+        "latencyP95Ms": 6768,
+        "meanInputTokens": 268.06060606060606,
+        "meanOutputTokens": 0,
+        "costPerEmail": 0,
+        "costPer1000": 0
+      },
+      "sweep": [
+        {
+          "threshold": 0,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "total": 132,
+          "answered": 129,
+          "correct": 117,
+          "coverage": 0.9772727272727273,
+          "accuracy": 0.8863636363636364,
+          "accuracyAnswered": 0.9069767441860465,
+          "macroF1": 0.7347322181690713,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "total": 132,
+          "answered": 126,
+          "correct": 115,
+          "coverage": 0.9545454545454546,
+          "accuracy": 0.8712121212121212,
+          "accuracyAnswered": 0.9126984126984127,
+          "macroF1": 0.7201417629989058,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "total": 132,
+          "answered": 116,
+          "correct": 111,
+          "coverage": 0.8787878787878788,
+          "accuracy": 0.8409090909090909,
+          "accuracyAnswered": 0.9568965517241379,
+          "macroF1": 0.6960974617787884,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "total": 132,
+          "answered": 106,
+          "correct": 102,
+          "coverage": 0.803030303030303,
+          "accuracy": 0.7727272727272727,
+          "accuracyAnswered": 0.9622641509433962,
+          "macroF1": 0.6481481481481481,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "total": 132,
+          "answered": 96,
+          "correct": 92,
+          "coverage": 0.7272727272727273,
+          "accuracy": 0.696969696969697,
+          "accuracyAnswered": 0.9583333333333334,
+          "macroF1": 0.5743971404182672,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "total": 132,
+          "answered": 80,
+          "correct": 78,
+          "coverage": 0.6060606060606061,
+          "accuracy": 0.5909090909090909,
+          "accuracyAnswered": 0.975,
+          "macroF1": 0.5324786324786325,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "total": 132,
+          "answered": 62,
+          "correct": 60,
+          "coverage": 0.4696969696969697,
+          "accuracy": 0.45454545454545453,
+          "accuracyAnswered": 0.967741935483871,
+          "macroF1": 0.4906354515050168,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "total": 132,
+          "answered": 50,
+          "correct": 49,
+          "coverage": 0.3787878787878788,
+          "accuracy": 0.3712121212121212,
+          "accuracyAnswered": 0.98,
+          "macroF1": 0.45465559016960877,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "total": 132,
+          "answered": 42,
+          "correct": 41,
+          "coverage": 0.3181818181818182,
+          "accuracy": 0.3106060606060606,
+          "accuracyAnswered": 0.9761904761904762,
+          "macroF1": 0.40618968844775294,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "total": 132,
+          "answered": 29,
+          "correct": 29,
+          "coverage": 0.2196969696969697,
+          "accuracy": 0.2196969696969697,
+          "accuracyAnswered": 1,
+          "macroF1": 0.3426796157059315,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "total": 132,
+          "answered": 23,
+          "correct": 23,
+          "coverage": 0.17424242424242425,
+          "accuracy": 0.17424242424242425,
+          "accuracyAnswered": 1,
+          "macroF1": 0.30595813204508854,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "total": 132,
+          "answered": 13,
+          "correct": 13,
+          "coverage": 0.09848484848484848,
+          "accuracy": 0.09848484848484848,
+          "accuracyAnswered": 1,
+          "macroF1": 0.23202614379084965,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "total": 132,
+          "answered": 1,
+          "correct": 1,
+          "coverage": 0.007575757575757576,
+          "accuracy": 0.007575757575757576,
+          "accuracyAnswered": 1,
+          "macroF1": 0.16666666666666666,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "total": 132,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        },
+        {
+          "threshold": 0.95,
+          "total": 132,
+          "answered": 0,
+          "correct": 0,
+          "coverage": 0,
+          "accuracy": 0,
+          "accuracyAnswered": null,
+          "macroF1": 0,
+          "classesWithoutExamples": [
+            "returns-and-exchanges"
+          ]
+        }
+      ]
+    }
+  ]
+}

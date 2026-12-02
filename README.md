@@ -75,7 +75,9 @@ tests/                        pruebas deterministas, sin red ni modelos
 
 ## Datos y licencias
 
-Los corpus (tickets de [Tobi Bueck](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets), CC BY-NC 4.0, y Enron anotado de UC Berkeley) se descargan a `data/`, que **git ignora**: no se redistribuyen. En el repositorio solo hay código, configuración, documentación y etiquetas (ids y destinos, sin texto de correos). Los correos de `docs/ejemplos-eml/` son sintéticos.
+Los corpus (tickets de [Tobi Bueck](https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets), CC BY-NC 4.0, y Enron anotado de UC Berkeley) se descargan a `data/raw/`, que **git ignora** y se re-descarga con `dataset:download`. Los modelos (`data/models/`, ~9 GB) tampoco se versionan.
+
+Este repositorio es **privado** y versiona solo los derivados pequeños: `data/prepared/` (lote `ajuste-1`), `data/gold/` (conjunto de oro) y `data/eval/` (resultados e informes). Contienen texto de correos de Tobi Bueck (uso no comercial, con atribución). **Si el repositorio se hace público o se usa con fines comerciales, hay que retirar `data/prepared/` y `data/gold/` del historial.** Los correos de `docs/ejemplos-eml/` son sintéticos.
 
 ## Documentación
 

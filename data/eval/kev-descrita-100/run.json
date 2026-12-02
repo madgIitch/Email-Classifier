@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "fingerprint": "9d858efe1a53b93ec56cc37ff891f6e3376cc72a3cc3db978f09cbef07c6ba94",
+  "batch": "ajuste-1",
+  "purpose": "Primer ajuste",
+  "taxonomy": {
+    "sha256": "34b101619da488a7914f670b1fe232076cc85109e3461ec372394dc4a006f4c1",
+    "ids": [
+      "billing-and-payments",
+      "customer-service",
+      "general-inquiry",
+      "human-resources",
+      "it-support",
+      "product-support",
+      "returns-and-exchanges",
+      "sales-and-pre-sales",
+      "service-outages-and-maintenance",
+      "technical-support"
+    ],
+    "custom": true
+  },
+  "limit": 100,
+  "sampleSize": 96,
+  "createdAt": "2026-12-02T00:02:59.486Z",
+  "hardware": {
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "cores": 16,
+    "memoryGiB": 15,
+    "platform": "linux"
+  },
+  "candidates": [
+    {
+      "id": "kev-4b-q4",
+      "kind": "systemone",
+      "model": "kev:4b-q4_K_M",
+      "quantization": "Q4_K_M",
+      "price": {
+        "inputPerMillion": 0,
+        "outputPerMillion": 0
+      }
+    }
+  ]
+}
